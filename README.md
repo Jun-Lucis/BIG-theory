@@ -166,3 +166,13 @@ The later papers discuss **conditional** ways to examine such questions. There i
 **Jun Lucis** — independent researcher.
 
 The research-development methodology that emerged during parts of the programme is documented separately as **[Failure-Preserving AI-Assisted Research](https://github.com/Jun-Lucis/failure-preserving-research)**. Methodological documentation does not certify the mathematical or physical correctness of BIG.
+
+### BIG-HCR R0 CP2 — Limited Negative Result
+
+An unreviewed technical note documenting history-dependent state preparation and remote-response discrimination below the predefined numerical threshold in a specified model.
+
+**Verdict:** FAIL_BELOW_THRESHOLD / STOP_WITH_SCOPE.
+
+The accompanying package supports saved-data reaggregation, not independent ODE reproduction or experimental validation.
+
+**Zenodo DOI:** [10.5281/zenodo.24972271](https://doi.org/10.5281/zenodo.24972271)
