@@ -1,6 +1,12 @@
 # BIG Publication Map
 
 
+## BIG-FOI D18: Surviving zero curves
+
+**Jun Lucis**, *Which Zero Curve Survives? Matching Initial Interface Neighborhoods in a Scalar Reaction–Diffusion Equation* (12 December 2026). Unreviewed preprint v1.0; Open Access, CC BY 4.0. [Zenodo record (PDF and LaTeX)](https://zenodo.org/records/25110274) · [Version DOI: 10.5281/zenodo.25110274](https://doi.org/10.5281/zenodo.25110274) · [Concept DOI: 10.5281/zenodo.25110273](https://doi.org/10.5281/zenodo.25110273).
+
+For a fixed one-dimensional scalar reaction–diffusion equation, the construction gives pairs of smooth initial fields that agree on open neighborhoods of all three initial zeros. Opposite signs of a small perturbation between the interfaces change which initial zero curve survives the first collision. The comparison concerns a specified family over a finite time interval. It does not imply nonuniqueness given the full initial field, establish physical persistence, or claim a new general zero-number theorem. Priority for the exact construction is unresolved. This record does not change B42 `SCIENCE NONE`.
+
 ## Independent evolution-mathematics preprint — BIG-MATH-02 R8 v0.4.2 (2026-11-20)
 
 **Jun Lucis**, *Waiting-Time Boundary Slopes for a Mixed Degenerate Diffusion: Vanishing Tangents, Averaged Regularization, and an Open Classical Trace Problem*, **unreviewed standalone Preprint v0.4.2**, **[version DOI: 10.5281/zenodo.24387025](https://doi.org/10.5281/zenodo.24387025)** ([record](https://zenodo.org/records/24387025)). CC BY 4.0, Open Access. The 20-page English manuscript, 9-page English technical appendix and public ZIP containing frozen proof/audit source materials are indexed in the [R8 record, including reported downloaded-file SHA-256 matches](../papers/BIG_MATH_02_R8/README.md).
