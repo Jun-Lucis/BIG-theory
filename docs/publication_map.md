@@ -13,6 +13,12 @@ For a fixed one-dimensional scalar reaction–diffusion equation, the constructi
 
 For the specified finite-interval configuration, reversing the signs of two perturbations located on the same side exchanges which initial zero curve survives the first collision. The two collision times lie in `24.7107 < t < 24.7198`; the result remains valid when the integrated amplitude in each window is varied independently by up to `3.1 × 10⁻¹¹`. The replay verifies the verdict from frozen certification inputs; it does not regenerate all continuous residual data. No external peer review or physical validation is claimed.
 
+## BIG-FOI: Same Geometry, Same Memory, Different Survivor
+
+**Jun Lucis**, *Same Geometry, Same Memory, Different Survivor: A Finite Boundary-Network Model of Arrival Order and Survival* (17 December 2026). Unreviewed technical report v1.0, Open Access, CC BY 4.0. [Zenodo record (PDF with verification appendix)](https://zenodo.org/records/25296765) · [Version DOI: 10.5281/zenodo.25296765](https://doi.org/10.5281/zenodo.25296765) · [Concept DOI: 10.5281/zenodo.25296764](https://doi.org/10.5281/zenodo.25296764).
+
+In a finite boundary network with fixed baseline geometry and the same prepared memory bit, reversing the opening order of two relay links changes which labelled boundary survives. A local gate that holds both competing links until receipt removes the reversal. This is a separate finite-network construction, not a D18 revision or a reduction of its continuous PDE, and does not establish physical validation or scholarly priority.
+
 ## Independent evolution-mathematics preprint — BIG-MATH-02 R8 v0.4.2 (2026-11-20)
 
 **Jun Lucis**, *Waiting-Time Boundary Slopes for a Mixed Degenerate Diffusion: Vanishing Tangents, Averaged Regularization, and an Open Classical Trace Problem*, **unreviewed standalone Preprint v0.4.2**, **[version DOI: 10.5281/zenodo.24387025](https://doi.org/10.5281/zenodo.24387025)** ([record](https://zenodo.org/records/24387025)). CC BY 4.0, Open Access. The 20-page English manuscript, 9-page English technical appendix and public ZIP containing frozen proof/audit source materials are indexed in the [R8 record, including reported downloaded-file SHA-256 matches](../papers/BIG_MATH_02_R8/README.md).
