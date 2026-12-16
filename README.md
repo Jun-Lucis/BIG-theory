@@ -20,6 +20,7 @@ These studies are **distinct model families, not one universal governing equatio
 The flagship is a synthesis and a source guide; it does not supersede the model-specific equations, frozen protocols, corrections, or citable original papers.
 
 - **BIG-FOI D18:** [Which Zero Curve Survives?](docs/publication_map.md#big-foi-d18-surviving-zero-curves) (unreviewed mathematical preprint, v1.0) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25110274).
+  - **Finite-interval supplement:** [Certified Survivor Exchange on a Finite Interval](docs/publication_map.md#d18-supplement-certified-survivor-exchange-on-a-finite-interval) (unreviewed technical report and replay package, v1.0) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25258507).
 
 ## BIG-MATH-02 R8 — new independent evolution preprint v0.4.2 (20 November 2026)
 
