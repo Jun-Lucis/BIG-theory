@@ -7,6 +7,12 @@
 
 For a fixed one-dimensional scalar reaction–diffusion equation, the construction gives pairs of smooth initial fields that agree on open neighborhoods of all three initial zeros. Opposite signs of a small perturbation between the interfaces change which initial zero curve survives the first collision. The comparison concerns a specified family over a finite time interval. It does not imply nonuniqueness given the full initial field, establish physical persistence, or claim a new general zero-number theorem. Priority for the exact construction is unresolved. This record does not change B42 `SCIENCE NONE`.
 
+### D18 supplement: Certified survivor exchange on a finite interval
+
+**Jun Lucis**, *Certified Survivor Exchange on a Finite Interval* (16 December 2026). Unreviewed technical report v1.0; a separate supplement to the preprint above. [Zenodo record (report and replay ZIP)](https://zenodo.org/records/25258507) · [Version DOI: 10.5281/zenodo.25258507](https://doi.org/10.5281/zenodo.25258507).
+
+For the specified finite-interval configuration, reversing the signs of two perturbations located on the same side exchanges which initial zero curve survives the first collision. The two collision times lie in `24.7107 < t < 24.7198`; the result remains valid when the integrated amplitude in each window is varied independently by up to `3.1 × 10⁻¹¹`. The replay verifies the verdict from frozen certification inputs; it does not regenerate all continuous residual data. No external peer review or physical validation is claimed.
+
 ## Independent evolution-mathematics preprint — BIG-MATH-02 R8 v0.4.2 (2026-11-20)
 
 **Jun Lucis**, *Waiting-Time Boundary Slopes for a Mixed Degenerate Diffusion: Vanishing Tangents, Averaged Regularization, and an Open Classical Trace Problem*, **unreviewed standalone Preprint v0.4.2**, **[version DOI: 10.5281/zenodo.24387025](https://doi.org/10.5281/zenodo.24387025)** ([record](https://zenodo.org/records/24387025)). CC BY 4.0, Open Access. The 20-page English manuscript, 9-page English technical appendix and public ZIP containing frozen proof/audit source materials are indexed in the [R8 record, including reported downloaded-file SHA-256 matches](../papers/BIG_MATH_02_R8/README.md).
