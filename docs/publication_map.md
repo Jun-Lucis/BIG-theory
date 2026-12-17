@@ -19,6 +19,12 @@ For the specified finite-interval configuration, reversing the signs of two pert
 
 In a finite boundary network with fixed baseline geometry and the same prepared memory bit, reversing the opening order of two relay links changes which labelled boundary survives. A local gate that holds both competing links until receipt removes the reversal. This is a separate finite-network construction, not a D18 revision or a reduction of its continuous PDE, and does not establish physical validation or scholarly priority.
 
+## BIG-FOI: Identical Pairwise Schedules, Different Retention Deadlines
+
+**Jun Lucis**, *Identical Pairwise Schedules, Different Retention Deadlines: An Exact Threshold in a Finite Boundary Network* (17 December 2026). Unrefereed technical note v1.0, Open Access, CC BY 4.0. [Zenodo record (PDF with JavaScript verification appendix)](https://zenodo.org/records/25319147) · [Version DOI: 10.5281/zenodo.25319147](https://doi.org/10.5281/zenodo.25319147).
+
+In a finite boundary network, families with identical pairwise opening schedules can differ in how long both candidate lineages must remain selectable to guarantee the correct choice. For integer period `P >= 2` and family offset `c`, the exact minimum deadline is `3P + 4 - d_P(c, 1)`, where `d_P` is cyclic distance. The maximum gap between families is `floor(P/2)` ticks. A causal lower bound and a matching protocol establish the result under the stated timing rules. This is a separate finite-network result, not an extension of the D18 PDE or a claim of physical validation.
+
 ## Independent evolution-mathematics preprint — BIG-MATH-02 R8 v0.4.2 (2026-11-20)
 
 **Jun Lucis**, *Waiting-Time Boundary Slopes for a Mixed Degenerate Diffusion: Vanishing Tangents, Averaged Regularization, and an Open Classical Trace Problem*, **unreviewed standalone Preprint v0.4.2**, **[version DOI: 10.5281/zenodo.24387025](https://doi.org/10.5281/zenodo.24387025)** ([record](https://zenodo.org/records/24387025)). CC BY 4.0, Open Access. The 20-page English manuscript, 9-page English technical appendix and public ZIP containing frozen proof/audit source materials are indexed in the [R8 record, including reported downloaded-file SHA-256 matches](../papers/BIG_MATH_02_R8/README.md).
