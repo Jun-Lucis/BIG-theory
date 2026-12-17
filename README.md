@@ -22,6 +22,7 @@ The flagship is a synthesis and a source guide; it does not supersede the model-
 - **BIG-FOI D18:** [Which Zero Curve Survives?](docs/publication_map.md#big-foi-d18-surviving-zero-curves) (unreviewed mathematical preprint, v1.0) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25110274).
   - **Finite-interval supplement:** [Certified Survivor Exchange on a Finite Interval](docs/publication_map.md#d18-supplement-certified-survivor-exchange-on-a-finite-interval) (unreviewed technical report and replay package, v1.0) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25258507).
 - **BIG-FOI boundary-network report:** [Same Geometry, Same Memory, Different Survivor](docs/publication_map.md#big-foi-same-geometry-same-memory-different-survivor) (unreviewed technical report, v1.0) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25296765).
+- **BIG-FOI retention-deadline note:** [Identical Pairwise Schedules, Different Retention Deadlines](docs/publication_map.md#big-foi-identical-pairwise-schedules-different-retention-deadlines) (unrefereed technical note, v1.0) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25319147).
 
 ## BIG-MATH-02 R8 — new independent evolution preprint v0.4.2 (20 November 2026)
 
