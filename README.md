@@ -23,6 +23,7 @@ The flagship is a synthesis and a source guide; it does not supersede the model-
   - **Finite-interval supplement:** [Certified Survivor Exchange on a Finite Interval](docs/publication_map.md#d18-supplement-certified-survivor-exchange-on-a-finite-interval) (unreviewed technical report and replay package, v1.0) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25258507).
 - **BIG-FOI boundary-network report:** [Same Geometry, Same Memory, Different Survivor](docs/publication_map.md#big-foi-same-geometry-same-memory-different-survivor) (unreviewed technical report, v1.0) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25296765).
 - **BIG-FOI retention-deadline note:** [Identical Pairwise Schedules, Different Retention Deadlines](docs/publication_map.md#big-foi-identical-pairwise-schedules-different-retention-deadlines) (unrefereed technical note, v1.0) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25319147).
+- **BIG-FOI timing-signals note:** [When Timing Signals Complement Each Other](docs/publication_map.md#big-foi-when-timing-signals-complement-each-other) (unrefereed technical note, v0.4) · [Zenodo record](https://zenodo.org/records/25403081).
 
 ## BIG-MATH-02 R8 — new independent evolution preprint v0.4.2 (20 November 2026)
 
