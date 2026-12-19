@@ -25,6 +25,12 @@ In a finite boundary network with fixed baseline geometry and the same prepared 
 
 In a finite boundary network, families with identical pairwise opening schedules can differ in how long both candidate lineages must remain selectable to guarantee the correct choice. For integer period `P >= 2` and family offset `c`, the exact minimum deadline is `3P + 4 - d_P(c, 1)`, where `d_P` is cyclic distance. The maximum gap between families is `floor(P/2)` ticks. A causal lower bound and a matching protocol establish the result under the stated timing rules. This is a separate finite-network result, not an extension of the D18 PDE or a claim of physical validation.
 
+## BIG-FOI: When Timing Signals Complement Each Other
+
+**Jun Lucis**, *When Timing Signals Complement Each Other: A Sharp Period Threshold for Zero-Error Identification* (19 December 2026). Unrefereed technical note v0.4, Open Access, CC BY 4.0. [Zenodo record (PDF with JavaScript verification appendix)](https://zenodo.org/records/25403081) · [Version DOI: 10.5281/zenodo.25403081](https://doi.org/10.5281/zenodo.25403081).
+
+In the stated finite boundary-network model, the smallest period at which two timing signals together require fewer auxiliary sender symbols than either signal alone is 5. At period 5 the minimum drops from three symbols with either individual signal to two with both; if the receiver is also told which lane departed first, the smallest period with this gain is 3. The result also holds with both route delays fixed at three ticks. The cost is the sender alphabet, not total communication, and the result does not establish physical persistence or a new physical law.
+
 ## Independent evolution-mathematics preprint — BIG-MATH-02 R8 v0.4.2 (2026-11-20)
 
 **Jun Lucis**, *Waiting-Time Boundary Slopes for a Mixed Degenerate Diffusion: Vanishing Tangents, Averaged Regularization, and an Open Classical Trace Problem*, **unreviewed standalone Preprint v0.4.2**, **[version DOI: 10.5281/zenodo.24387025](https://doi.org/10.5281/zenodo.24387025)** ([record](https://zenodo.org/records/24387025)). CC BY 4.0, Open Access. The 20-page English manuscript, 9-page English technical appendix and public ZIP containing frozen proof/audit source materials are indexed in the [R8 record, including reported downloaded-file SHA-256 matches](../papers/BIG_MATH_02_R8/README.md).
