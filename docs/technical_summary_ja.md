@@ -2,6 +2,18 @@
 
 **境界情報幾何学（Boundary Information Geometry; BIG）** は、境界を明示的な数理対象として扱う数理・数値研究プログラムです。境界を、動的場、幾何コスト、履歴を持つinterface、readout構造、branch / reconfiguration geometry、有限時間response zero setなどとしてモデル化します。
 
+**読む入口：** [BIG全体の総説（日本語参考訳あり）](https://zenodo.org/records/23486616) · [BIG-B44『何がその個を次へつなぐのか』（日本語参考訳あり）](https://zenodo.org/records/25435411)
+
+## 系譜研究で新たに分けたこと
+
+BIG-B44は、**個が続くこと、続いた個を観測から識別できること、その情報が決定に間に合うこと**を区別します。B17の「保存された履歴と読み出せる履歴は別」という問いを引き継ぎ、連続場と有限模型の結果を同一視せずに並べた統合稿です。
+
+- **D18（連続場）:** [界面の局所近傍が一致しても残存が入れ替わる構成](https://zenodo.org/records/25110274)。[有限区間の認証追補](https://zenodo.org/records/25258507)は指定条件に限定されます。
+- **隠れた締切（有限模型）:** [全深さの厳密閾値](https://zenodo.org/records/25433535)。指定の二値模型で、閾値より小さい任意の開示時刻の集合には共通の誤りゼロ規則があり、閾値ちょうどでは連続配置が不成立の例になります。
+- **比較事例:** 通信での保護枠の必要数と、細胞追跡記録の粗視化による観測の違いを比較しました。実通信での改善や、新たな生物学的機構を実証したものではありません。
+
+バルクを置かない有限模型の成立は、自然界にバルクが存在しない証拠ではありません。[系譜研究の論文索引](publication_map.md#lineage-research-sequence)
+
 ## 現在のprogramme-level結論
 
 > **BIGは、系固有の境界幾何・応答・履歴・branch structure・reconfigurationを比較するための共通形式言語を提供する。現時点の証拠は、programme全体に一つの普遍的定量境界則があることを確立していない。**
@@ -73,7 +85,7 @@ BIGは現時点で、次を確立していません。
 
 - 一つの普遍的boundary equationやscalar invariant
 - universal response-normal field、reset law、critical rate
-- continuum free-boundary / curvature theorem
+- この研究系列全体に共通する一般的な連続体の自由境界則・曲率則
 - Navier–Stokes blow-up / regularity result
 - 核分裂・核融合・生物・認知・AI・宇宙論の定量理論
 - domain-specific calibrationなしの外部実証妥当性
