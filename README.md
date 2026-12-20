@@ -8,6 +8,13 @@ These studies are **distinct model families, not one universal governing equatio
 
 **Research approach (14 November 2026):** BIG uses boundaries as an *exploratory lens alongside bulk explanations*, not as a claim that every phenomenon reduces to a boundary. Cases that fit, fail, require new assumptions or remain unresolved are all part of the research record. Philosophical individuality and relational significance are distinct from mathematical observability and physical validation. [Research approach and evidence boundaries](docs/research_approach_2026_11_14.md).
 
+## BIG-B44 — What Carries an Individual Forward?
+
+**A synthesis on lineage, observation, and irreversible decisions** · Jun Lucis · 20 December 2026 · Unrefereed preprint v1.0 · CC BY 4.0.
+
+- [Zenodo record: English canonical text and Japanese reference translation](https://zenodo.org/records/25435411) · [DOI: 10.5281/zenodo.25435411](https://doi.org/10.5281/zenodo.25435411) · [Scope and related papers](docs/publication_map.md#big-b44-what-carries-an-individual-forward).
+- The paper asks what continues through change, what an observer can identify, and what can be identified in time to act. It synthesizes the lineage research within BIG, not the whole programme.
+
 ## Start here — the programme-wide preprint
 
 **Boundary Information Geometry: Distinct Model Families, Preserved Failures, and a Path toward Physical Measurement**  
