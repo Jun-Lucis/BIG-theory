@@ -1,6 +1,12 @@
 # BIG Publication Map
 
 
+## BIG-B44: What Carries an Individual Forward?
+
+**Jun Lucis**, *What Carries an Individual Forward? Lineage, observation, and irreversible decisions in Boundary Information Geometry* (20 December 2026). Unrefereed synthesis preprint v1.0; Open Access, CC BY 4.0. [Zenodo record (English canonical text and Japanese reference translation)](https://zenodo.org/records/25435411) · [Version DOI: 10.5281/zenodo.25435411](https://doi.org/10.5281/zenodo.25435411).
+
+BIG-B44 distinguishes three questions: whether a lineage continues through change, whether an observer can identify that continuity, and whether the information is available in time to act. It brings together the D18 interface example, [exclusive handoff](https://zenodo.org/records/25355042), finite timing models, and the [exact hidden-deadline threshold](https://zenodo.org/records/25433535). Communication and cell-record examples are comparisons, not physical or biological validation. The paper synthesizes one research thread within BIG; it does not replace the programme-wide preprint or the original technical papers.
+
 ## BIG-FOI D18: Surviving zero curves
 
 **Jun Lucis**, *Which Zero Curve Survives? Matching Initial Interface Neighborhoods in a Scalar Reaction–Diffusion Equation* (12 December 2026). Unreviewed preprint v1.0; Open Access, CC BY 4.0. [Zenodo record (PDF and LaTeX)](https://zenodo.org/records/25110274) · [Version DOI: 10.5281/zenodo.25110274](https://doi.org/10.5281/zenodo.25110274) · [Concept DOI: 10.5281/zenodo.25110273](https://doi.org/10.5281/zenodo.25110273).
