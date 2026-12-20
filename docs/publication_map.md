@@ -5,37 +5,66 @@
 
 **Jun Lucis**, *What Carries an Individual Forward? Lineage, observation, and irreversible decisions in Boundary Information Geometry* (20 December 2026). Unrefereed synthesis preprint v1.0; Open Access, CC BY 4.0. [Zenodo record (English canonical text and Japanese reference translation)](https://zenodo.org/records/25435411) · [Version DOI: 10.5281/zenodo.25435411](https://doi.org/10.5281/zenodo.25435411).
 
-BIG-B44 distinguishes three questions: whether a lineage continues through change, whether an observer can identify that continuity, and whether the information is available in time to act. It brings together the D18 interface example, [exclusive handoff](https://zenodo.org/records/25355042), finite timing models, and the [exact hidden-deadline threshold](https://zenodo.org/records/25433535). Communication and cell-record examples are comparisons, not physical or biological validation. The paper synthesizes one research thread within BIG; it does not replace the programme-wide preprint or the original technical papers.
+BIG-B44 distinguishes three questions: whether a lineage continues through change, whether an observer can identify that continuity, and whether the information is available in time to act. It brings together the D18 interface example, [exclusive handoff](#rerouting-is-not-replacement), finite timing models, and the [exact hidden-deadline threshold](#consecutive-placements-are-extremal). Communication and cell-record examples are comparisons, not physical or biological validation. The paper synthesizes one research thread within BIG; it does not replace the programme-wide preprint or the original technical papers.
 
-## BIG-FOI D18: Surviving zero curves
+## Lineage research sequence
+
+These are separate models and comparisons, not successive versions of one model. For the synthesis, start with [BIG-B44](#big-b44-what-carries-an-individual-forward).
+
+### 1. Interfaces and survival
+
+#### BIG-FOI D18: Surviving zero curves
 
 **Jun Lucis**, *Which Zero Curve Survives? Matching Initial Interface Neighborhoods in a Scalar Reaction–Diffusion Equation* (12 December 2026). Unreviewed preprint v1.0; Open Access, CC BY 4.0. [Zenodo record (PDF and LaTeX)](https://zenodo.org/records/25110274) · [Version DOI: 10.5281/zenodo.25110274](https://doi.org/10.5281/zenodo.25110274) · [Concept DOI: 10.5281/zenodo.25110273](https://doi.org/10.5281/zenodo.25110273).
 
 For a fixed one-dimensional scalar reaction–diffusion equation, the construction gives pairs of smooth initial fields that agree on open neighborhoods of all three initial zeros. Opposite signs of a small perturbation between the interfaces change which initial zero curve survives the first collision. The comparison concerns a specified family over a finite time interval. It does not imply nonuniqueness given the full initial field, establish physical persistence, or claim a new general zero-number theorem. Priority for the exact construction is unresolved. This record does not change B42 `SCIENCE NONE`.
 
-### D18 supplement: Certified survivor exchange on a finite interval
+##### D18 supplement: Certified survivor exchange on a finite interval
 
 **Jun Lucis**, *Certified Survivor Exchange on a Finite Interval* (16 December 2026). Unreviewed technical report v1.0; a separate supplement to the preprint above. [Zenodo record (report and replay ZIP)](https://zenodo.org/records/25258507) · [Version DOI: 10.5281/zenodo.25258507](https://doi.org/10.5281/zenodo.25258507).
 
 For the specified finite-interval configuration, reversing the signs of two perturbations located on the same side exchanges which initial zero curve survives the first collision. The two collision times lie in `24.7107 < t < 24.7198`; the result remains valid when the integrated amplitude in each window is varied independently by up to `3.1 × 10⁻¹¹`. The replay verifies the verdict from frozen certification inputs; it does not regenerate all continuous residual data. No external peer review or physical validation is claimed.
 
-## BIG-FOI: Same Geometry, Same Memory, Different Survivor
+### 2. Exclusive handoff
+
+#### Rerouting Is Not Replacement
+
+**Jun Lucis**, *Rerouting Is Not Replacement: Exclusive Handoff and a Sharp Retention Deadline in a Finite Boundary Network* (18 December 2026), v1.0. [Zenodo record](https://zenodo.org/records/25355042) · [Version DOI](https://doi.org/10.5281/zenodo.25355042).
+
+An exclusive handoff can preserve continuity even during an interval with no usable holder. Identifying which receiving slot corresponds to the transferred lineage is a separate task, with its own timing assumptions.
+
+### 3. Timing and deadlines
+
+#### BIG-FOI: Same Geometry, Same Memory, Different Survivor
 
 **Jun Lucis**, *Same Geometry, Same Memory, Different Survivor: A Finite Boundary-Network Model of Arrival Order and Survival* (17 December 2026). Unreviewed technical report v1.0, Open Access, CC BY 4.0. [Zenodo record (PDF with verification appendix)](https://zenodo.org/records/25296765) · [Version DOI: 10.5281/zenodo.25296765](https://doi.org/10.5281/zenodo.25296765) · [Concept DOI: 10.5281/zenodo.25296764](https://doi.org/10.5281/zenodo.25296764).
 
 In a finite boundary network with fixed baseline geometry and the same prepared memory bit, reversing the opening order of two relay links changes which labelled boundary survives. A local gate that holds both competing links until receipt removes the reversal. This is a separate finite-network construction, not a D18 revision or a reduction of its continuous PDE, and does not establish physical validation or scholarly priority.
 
-## BIG-FOI: Identical Pairwise Schedules, Different Retention Deadlines
+#### BIG-FOI: Identical Pairwise Schedules, Different Retention Deadlines
 
 **Jun Lucis**, *Identical Pairwise Schedules, Different Retention Deadlines: An Exact Threshold in a Finite Boundary Network* (17 December 2026). Unrefereed technical note v1.0, Open Access, CC BY 4.0. [Zenodo record (PDF with JavaScript verification appendix)](https://zenodo.org/records/25319147) · [Version DOI: 10.5281/zenodo.25319147](https://doi.org/10.5281/zenodo.25319147).
 
 In a finite boundary network, families with identical pairwise opening schedules can differ in how long both candidate lineages must remain selectable to guarantee the correct choice. For integer period `P >= 2` and family offset `c`, the exact minimum deadline is `3P + 4 - d_P(c, 1)`, where `d_P` is cyclic distance. The maximum gap between families is `floor(P/2)` ticks. A causal lower bound and a matching protocol establish the result under the stated timing rules. This is a separate finite-network result, not an extension of the D18 PDE or a claim of physical validation.
 
-## BIG-FOI: When Timing Signals Complement Each Other
+#### Consecutive Placements Are Extremal
+
+**Jun Lucis**, *Consecutive Placements Are Extremal* (20 December 2026), v1.0. [Zenodo record](https://zenodo.org/records/25433535) · [Version DOI](https://doi.org/10.5281/zenodo.25433535).
+
+Start here for the exact hidden-deadline threshold at every depth in the specified binary model. All smaller schedule families admit a common zero-error rule; a consecutive family realizes the first obstruction. This does not classify every family at or above the threshold or establish the same threshold for other label counts.
+
+**Earlier proofs and milestones:** [Hidden Deadlines and Lineage Preservation v0.3](https://zenodo.org/records/25408107) · [The Exact Threshold at Seven Slots](https://zenodo.org/records/25431156) · [Fibonacci-weight bounds and exact thresholds](https://zenodo.org/records/25432019), which also records the LP dual certificates. These records remain individually citable.
+
+#### BIG-FOI: When Timing Signals Complement Each Other
 
 **Jun Lucis**, *When Timing Signals Complement Each Other: A Sharp Period Threshold for Zero-Error Identification* (19 December 2026). Unrefereed technical note v0.4, Open Access, CC BY 4.0. [Zenodo record (PDF with JavaScript verification appendix)](https://zenodo.org/records/25403081) · [Version DOI: 10.5281/zenodo.25403081](https://doi.org/10.5281/zenodo.25403081).
 
 In the stated finite boundary-network model, the smallest period at which two timing signals together require fewer auxiliary sender symbols than either signal alone is 5. At period 5 the minimum drops from three symbols with either individual signal to two with both; if the receiver is also told which lane departed first, the smallest period with this gain is 3. The result also holds with both route delays fixed at three ticks. The cost is the sender alphabet, not total communication, and the result does not establish physical persistence or a new physical law.
+
+### 4. Communication and cell-record comparisons
+
+- **Fewer Protected Slots with Release-Dependent Codes**, v1.0. [Zenodo record](https://zenodo.org/records/25434377). An exact finite comparison of protected receiver positions under specified error and timing assumptions, not a demonstrated saving in bandwidth or energy.
+- **Same Lineage, Unresolved Contact**, v1.0. [Zenodo record](https://zenodo.org/records/25423396). Temporal and lineage coarsening can jointly hide changes in tracked cell-contact records; those records do not establish physical detachment or reconnection.
 
 ## Independent evolution-mathematics preprint — BIG-MATH-02 R8 v0.4.2 (2026-11-20)
 
