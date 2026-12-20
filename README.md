@@ -8,14 +8,9 @@ These studies are **distinct model families, not one universal governing equatio
 
 **Research approach (14 November 2026):** BIG uses boundaries as an *exploratory lens alongside bulk explanations*, not as a claim that every phenomenon reduces to a boundary. Cases that fit, fail, require new assumptions or remain unresolved are all part of the research record. Philosophical individuality and relational significance are distinct from mathematical observability and physical validation. [Research approach and evidence boundaries](docs/research_approach_2026_11_14.md).
 
-## BIG-B44 — What Carries an Individual Forward?
+## Start here
 
-**A synthesis on lineage, observation, and irreversible decisions** · Jun Lucis · 20 December 2026 · Unrefereed preprint v1.0 · CC BY 4.0.
-
-- [Zenodo record: English canonical text and Japanese reference translation](https://zenodo.org/records/25435411) · [DOI: 10.5281/zenodo.25435411](https://doi.org/10.5281/zenodo.25435411) · [Scope and related papers](docs/publication_map.md#big-b44-what-carries-an-individual-forward).
-- The paper asks what continues through change, what an observer can identify, and what can be identified in time to act. It synthesizes the lineage research within BIG, not the whole programme.
-
-## Start here — the programme-wide preprint
+### Start here — the programme-wide preprint
 
 **Boundary Information Geometry: Distinct Model Families, Preserved Failures, and a Path toward Physical Measurement**  
 *Jun Lucis · 2026 · Preprint v1.0 · CC BY 4.0*
@@ -24,101 +19,16 @@ These studies are **distinct model families, not one universal governing equatio
 - **[Version-specific DOI: 10.5281/zenodo.23486616](https://doi.org/10.5281/zenodo.23486616)**.
 - [Technical overview](docs/technical_summary.md) · [Limitations and scope](docs/limitations.md) · [Full publication map](docs/publication_map.md).
 
-The flagship is a synthesis and a source guide; it does not supersede the model-specific equations, frozen protocols, corrections, or citable original papers.
+The programme-wide preprint is a synthesis and a source guide; it does not supersede the model-specific equations, frozen protocols, corrections, or citable original papers.
 
-- **BIG-FOI D18:** [Which Zero Curve Survives?](docs/publication_map.md#big-foi-d18-surviving-zero-curves) (unreviewed mathematical preprint, v1.0) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25110274).
-  - **Finite-interval supplement:** [Certified Survivor Exchange on a Finite Interval](docs/publication_map.md#d18-supplement-certified-survivor-exchange-on-a-finite-interval) (unreviewed technical report and replay package, v1.0) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25258507).
-- **BIG-FOI boundary-network report:** [Same Geometry, Same Memory, Different Survivor](docs/publication_map.md#big-foi-same-geometry-same-memory-different-survivor) (unreviewed technical report, v1.0) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25296765).
-- **BIG-FOI retention-deadline note:** [Identical Pairwise Schedules, Different Retention Deadlines](docs/publication_map.md#big-foi-identical-pairwise-schedules-different-retention-deadlines) (unrefereed technical note, v1.0) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25319147).
-- **BIG-FOI timing-signals note:** [When Timing Signals Complement Each Other](docs/publication_map.md#big-foi-when-timing-signals-complement-each-other) (unrefereed technical note, v0.4) · [Zenodo record](https://zenodo.org/records/25403081).
+### BIG-B44 — What Carries an Individual Forward?
 
-## BIG-MATH-02 R8 — new independent evolution preprint v0.4.2 (20 November 2026)
+**A synthesis on lineage, observation, and irreversible decisions** · Jun Lucis · 20 December 2026 · Unrefereed preprint v1.0 · CC BY 4.0.
 
-**Waiting-Time Boundary Slopes for a Mixed Degenerate Diffusion: Vanishing Tangents, Averaged Regularization, and an Open Classical Trace Problem.** *Jun Lucis · v0.4.2 · CC BY 4.0 · not externally peer reviewed.*
+- [Zenodo record: English canonical text and Japanese reference translation](https://zenodo.org/records/25435411) · [DOI: 10.5281/zenodo.25435411](https://doi.org/10.5281/zenodo.25435411) · [Scope and related papers](docs/publication_map.md#big-b44-what-carries-an-individual-forward).
+- The paper asks what continues through change, what an observer can identify, and what can be identified in time to act. It synthesizes the lineage research within BIG, not the whole programme.
 
-- **[Version-specific DOI: 10.5281/zenodo.24387025](https://doi.org/10.5281/zenodo.24387025)** · [Zenodo record and three files](https://zenodo.org/records/24387025) · [R8 paper index, scope and reported post-publication SHA-256 checks](papers/BIG_MATH_02_R8/README.md).
-- **One-dimensional original mixed-flux PDE:** `u_t = partial_x(u^2 u_x + 4 gamma (u_x)^3)`, `gamma > 0`. Restricted U01/Definition 3.1, U03, U07 and U08 proof chains have **source-scoped AI mathematical audit results**; the frozen v0.4 manuscript received `MANUSCRIPT_FINAL_AUDIT_PASS_WITH_SCOPE`. v0.4.2 only updates publication display, **not mathematics**, and has no separate new math audit.
-- **Limitations:** the classical vacuum-tip pressure-gradient trace was `INCONCLUSIVE` in the original preprint; an actual positive-time PDE nonconvergence counterexample is `COUNTEREXAMPLE_NOT_FOUND`; novelty `NOT_ESTABLISHED`, priority `PRIORITY_UNRESOLVED`, human peer review `NOT_DONE`. No BIG-specific physical-law validation. This **standalone evolution record** is distinct from the separate BIG-MATH-02 static-observation record and from BIG-MATH-01.
-- **Follow-up (15 December 2026):** [A Local Pressure-Gradient Estimate and the R8 Vacuum-Tip Trace](https://doi.org/10.5281/zenodo.25234145), unreviewed preprint v1.0.1. For the special trajectory generated by R8 Definition 6.1, the classical pressure-gradient trace is zero at the stationary right support endpoint for every positive waiting time, uniformly on compact time subintervals. This answers Open Problem 9.2 for that trajectory only; a general classical trace for all waiting weak solutions is not established.
-
-## BIG-MATH-01 — current mathematics preprint v1.1 (13 November 2026)
-
-**Well-posedness and Degenerate Limits of a Positive-Flux Boundary-Formation Prototype: A Source-Scoped Mathematical Analysis within Boundary Information Geometry.** *Jun Lucis · v1.1 · CC BY 4.0 · not externally peer reviewed.*
-
-- **[Current version-specific DOI: 10.5281/zenodo.24182121](https://doi.org/10.5281/zenodo.24182121)** · [current three-file Zenodo record](https://zenodo.org/records/24182121) · [version-scoped scope, hashes and retained v1.0 history](papers/BIG_MATH_01_positive_flux/README.md).
-- **[Original v1.0 RevB DOI: 10.5281/zenodo.23969711](https://doi.org/10.5281/zenodo.23969711)** · [all-version DOI](https://doi.org/10.5281/zenodo.23969710). The original Japanese reference translation remains in the original version; it was **not** part of the v1.1 release.
-- The corrected *positive-flux* prototype has an internal `PASS_WITH_SCOPE` mathematical audit for four principal statements. Its novelty assessment remains **one direct consequence and three applications of existing mathematics**; no new general PDE theorem or BIG-specific physical validation is claimed. Historical *negative-flux* operator well-posedness, general sharp free-support certification and coefficient identifiability do not follow. An internal audit is not external peer review.
-- The duplicate deposit `23969747` was removed; it is not a separate operative paper.
-
-## Newly published independent history/measurement preprint — BIG-OC3 C19–P92 (5 November 2026)
-
-**History-Dependent Response, Predictive Transfer, and Limits of Identifiability: Failure-Preserving Mathematical and Experimental Benchmarks from C19 to P92 Steel.** *Jun Lucis · Preprint v1.0 RevA · CC BY 4.0 · not peer reviewed.*
-
-- **[Version-specific DOI: 10.5281/zenodo.23965486](https://doi.org/10.5281/zenodo.23965486)** · [record and files](https://zenodo.org/records/23965486) · [paper-specific evidence and verification limits](papers/OC3_C19_P92_history_steel/README.md).
-- C19's internal history mechanism and synthetic predictions do not establish robust external readout: its noise/unknown-gain observation gate **FAILed**. On **three P92 steel specimens** (630,582 time-series rows), a conventional two-branch Maxwell model had limited within-RF holdout success (NRMSE 0.02224), but unchanged-parameter RF-to-SLR/SLC transfer **FAILed**, as did the shared-parameter joint improvement test. No BIG-specific incremental physical prediction has been established. The published Japanese PDF's *post-download SHA-256 check remains open* (size/MD5 matched; no mismatch detected).
-
-These are **distinct model families and separate independent Zenodo records**, not new B-numbers or newer versions of B4/B42. The overall B42 scientific verdict **SCIENCE NONE** and earlier FAIL/INCONCLUSIVE states are unchanged.
-
-## Updated BIG-B5 preprint — v1.2 (1 November 2026)
-
-**Mobility-Dependent Free-Boundary Exponents in a Mixed-Gradient Numerical Field — revised source-linked replication and PDE limitations.**
-
-- [**Current B5 version-specific DOI: 10.5281/zenodo.23850139**](https://doi.org/10.5281/zenodo.23850139) · [English/Japanese papers and B5-only reproducibility supplement](https://zenodo.org/records/23850139) · CC BY 4.0.
-- [B5 research README](papers/B5_mobility_dependent_boundary_exponents/README.md) · [v1.2 mathematical/source audit](docs/B5_v1_2_source_replay_grid_and_fit_audit_2026_11_01.md) · [historical v1.1 dataset](https://doi.org/10.5281/zenodo.23381643) · [original v1](https://doi.org/10.5281/zenodo.20575991).
-
-Nine historical B5.11 finite-grid mobility outcomes and the effective
-boundary-exponent fits are retained; source-aligned independent
-same-scheme numerical replays succeeded for 9/9 cases, with
-FTZ/DAZ floating-point conditions disclosed. CP7 documents
-fit-definition sensitivity, grid/filter dependence of weak-boundary
-negative principal coefficients, and a **conditional fixed-profile
-L² semigroup-generation obstruction** for a separate positive
-smooth test field. The original elliptical nonlinear continuum
-initial-value problem, exact support-edge exponent and physical
-prediction are **not established**.
-
-## Updated BIG-B7 preprint — v1.1 (31 October 2026)
-
-**Free-Boundary Exponent Across a Runaway Transition — revised numerical and mathematical audit.**
-
-- [**Current B7 version-specific DOI: 10.5281/zenodo.23835715**](https://doi.org/10.5281/zenodo.23835715) · [English/Japanese papers and reproducibility ZIP](https://zenodo.org/records/23835715).
-- [B7 research README](papers/B7_boundary_exponent/README.md) · [v1.1 source and mathematical audit](docs/B7_v1_1_source_numerical_and_linearization_audit_2026_10_31.md) · [historical B7 DOI 10.5281/zenodo.20603601](https://doi.org/10.5281/zenodo.20603601).
-
-The historical gamma bracket and fitted boundary exponent remain **finite-grid,
-finite-time numerical observations**. The recovered source and subset trajectory
-replays support those archived calculations; grid/stencil sensitivity and a
-**conditional time-frozen linearization L2 semigroup obstruction** restrict
-continuum interpretation. No nonlinear PDE blow-up, continuum-critical gamma,
-universal exponent or independently calibrated physical instability is proven.
-
-## Updated BIG-B8 preprint — v0.3 (31 October 2026)
-
-**Boundary Anisotropy and Finite-Time Separatrix Thresholds — revised source and mathematical audit.**
-
-- [**Current B8 version-specific DOI: 10.5281/zenodo.23832946**](https://doi.org/10.5281/zenodo.23832946) · [English/Japanese manuscripts and reproducibility supplement](https://zenodo.org/records/23832946).
-- [B8 research summary](papers/B8_finite_time_separatrix/README.md) · [v0.3 mathematical/source audit](docs/B8_v0_3_source_and_mathematical_audit_2026_10_31.md) · [historical v0.2 documentation correction](docs/B8_documentation_correction_2026_10_15.md).
-
-B8's original shape-dependent thresholds are **finite-grid, finite-time numerical observations** under a box-projected scheme. The v0.3 audit preserves those results while documenting spatial-scheme sensitivity and a conditional time-frozen continuum-linearization well-posedness obstruction. It does **not** prove a nonlinear PDE blow-up, a universal separatrix, or external physical validity; it does not change separate later-study verdicts.
-
-## New independent preprint — Unified U0 and observer backaction (26 October 2026)
-
-**Boundary–Flow–History Coupling with Observer Backaction: Mathematical Structure, Numerical Verification, and Predictive Limits**  
-*Jun Lucis · Zenodo Preprint v1.0 · CC BY 4.0 for papers/new documentation*
-
-- **[Version-specific DOI: 10.5281/zenodo.23650894](https://doi.org/10.5281/zenodo.23650894)** · [All-version DOI](https://doi.org/10.5281/zenodo.23650893).
-- [Research scope, original numerical FAILs, observer R0–R2 and public reproduction files](papers/Unified_boundary_flow_history_observer/README.md) · [Publication map](docs/publication_map.md).
-
-This independent post-B42 candidate couples structural field, incompressible flow, internal history and thermal bookkeeping under explicit assumptions. **Observer backaction is a later extension to the originally passive-readout U0**, not part of its initial definition. Restricted analytical identities and internal numerical checks coexist with **P3.3a/P3.3b/P3.4 prospective synthetic prediction FAILs**; the observer QA passes do not change those outcomes. Equivalent ordinary internal-variable descriptions exist. **BIG-specific added predictive value is NOT DEMONSTRATED**, and no independently calibrated physical measurement or general sharp 2D support theorem is claimed.
-
-## New independent preprint — Fluid History (25 October 2026)
-
-**Boundary History and Observability in Classical Fluid Dynamics: Prospective Numerical Tests, Classical Comparators, and Predictive Limits**  
-*Jun Lucis · Zenodo Preprint v1.0*
-
-- **[Version-specific DOI: 10.5281/zenodo.23635004](https://doi.org/10.5281/zenodo.23635004)** · [All-version DOI](https://doi.org/10.5281/zenodo.23635003).
-- [Research scope, preserved FAIL/PASS results and reproduction guide](papers/Fluid_History_classical_NS/README.md) · [Publication map](docs/publication_map.md).
-
-This post-B42 study uses **ordinary Navier–Stokes/Newtonian fluid equations** to examine whether partial pressure observations can read out preparation history and predict later response. The prospective R4.4/R4.5 numerical tests passed their frozen gates; a **conventional A-optimal six-sector layout outperformed** an earlier six-sector candidate under simulated independent noise. Initial failures, post-outcome analyses and independent-replay limits remain explicit. **No BIG-specific physical law or additional predictive value over equally informed classical methods was demonstrated.** The archive is public on Zenodo; access to the author's private Drive is not required.
+Browse the [full publication map](docs/publication_map.md) or go directly to the [lineage research sequence](docs/publication_map.md#lineage-research-sequence).
 
 ## What the research has examined
 
@@ -143,6 +53,99 @@ For the source-defined equations and results, begin with the [publication map](d
 - **Physical correspondence remains open.** The B42/CA16 assessment identifies calibration/identifiability limits, including a reciprocal completion equivalent to a conventional distributed-Maxwell model. Proposed microgel-interface measurement protocols are conditional and unperformed. [B42 preprint](https://doi.org/10.5281/zenodo.23432804) · [Flagship preprint](https://doi.org/10.5281/zenodo.23486616).
 
 These examples are not a count or vote on the truth of BIG. Formal verdicts belong to their respective frozen protocol and evidence class.
+
+<details>
+<summary>Selected publication and update notices (October–December 2026)</summary>
+
+### BIG-MATH-02 R8 — new independent evolution preprint v0.4.2 (20 November 2026)
+
+**Waiting-Time Boundary Slopes for a Mixed Degenerate Diffusion: Vanishing Tangents, Averaged Regularization, and an Open Classical Trace Problem.** *Jun Lucis · v0.4.2 · CC BY 4.0 · not externally peer reviewed.*
+
+- **[Version-specific DOI: 10.5281/zenodo.24387025](https://doi.org/10.5281/zenodo.24387025)** · [Zenodo record and three files](https://zenodo.org/records/24387025) · [R8 paper index, scope and reported post-publication SHA-256 checks](papers/BIG_MATH_02_R8/README.md).
+- **One-dimensional original mixed-flux PDE:** `u_t = partial_x(u^2 u_x + 4 gamma (u_x)^3)`, `gamma > 0`. Restricted U01/Definition 3.1, U03, U07 and U08 proof chains have **source-scoped AI mathematical audit results**; the frozen v0.4 manuscript received `MANUSCRIPT_FINAL_AUDIT_PASS_WITH_SCOPE`. v0.4.2 only updates publication display, **not mathematics**, and has no separate new math audit.
+- **Limitations:** the classical vacuum-tip pressure-gradient trace was `INCONCLUSIVE` in the original preprint; an actual positive-time PDE nonconvergence counterexample is `COUNTEREXAMPLE_NOT_FOUND`; novelty `NOT_ESTABLISHED`, priority `PRIORITY_UNRESOLVED`, human peer review `NOT_DONE`. No BIG-specific physical-law validation. This **standalone evolution record** is distinct from the separate BIG-MATH-02 static-observation record and from BIG-MATH-01.
+- **Follow-up (15 December 2026):** [A Local Pressure-Gradient Estimate and the R8 Vacuum-Tip Trace](https://doi.org/10.5281/zenodo.25234145), unreviewed preprint v1.0.1. For the special trajectory generated by R8 Definition 6.1, the classical pressure-gradient trace is zero at the stationary right support endpoint for every positive waiting time, uniformly on compact time subintervals. This answers Open Problem 9.2 for that trajectory only; a general classical trace for all waiting weak solutions is not established.
+
+### BIG-MATH-01 — current mathematics preprint v1.1 (13 November 2026)
+
+**Well-posedness and Degenerate Limits of a Positive-Flux Boundary-Formation Prototype: A Source-Scoped Mathematical Analysis within Boundary Information Geometry.** *Jun Lucis · v1.1 · CC BY 4.0 · not externally peer reviewed.*
+
+- **[Current version-specific DOI: 10.5281/zenodo.24182121](https://doi.org/10.5281/zenodo.24182121)** · [current three-file Zenodo record](https://zenodo.org/records/24182121) · [version-scoped scope, hashes and retained v1.0 history](papers/BIG_MATH_01_positive_flux/README.md).
+- **[Original v1.0 RevB DOI: 10.5281/zenodo.23969711](https://doi.org/10.5281/zenodo.23969711)** · [all-version DOI](https://doi.org/10.5281/zenodo.23969710). The original Japanese reference translation remains in the original version; it was **not** part of the v1.1 release.
+- The corrected *positive-flux* prototype has an internal `PASS_WITH_SCOPE` mathematical audit for four principal statements. Its novelty assessment remains **one direct consequence and three applications of existing mathematics**; no new general PDE theorem or BIG-specific physical validation is claimed. Historical *negative-flux* operator well-posedness, general sharp free-support certification and coefficient identifiability do not follow. An internal audit is not external peer review.
+- The duplicate deposit `23969747` was removed; it is not a separate operative paper.
+
+### Newly published independent history/measurement preprint — BIG-OC3 C19–P92 (5 November 2026)
+
+**History-Dependent Response, Predictive Transfer, and Limits of Identifiability: Failure-Preserving Mathematical and Experimental Benchmarks from C19 to P92 Steel.** *Jun Lucis · Preprint v1.0 RevA · CC BY 4.0 · not peer reviewed.*
+
+- **[Version-specific DOI: 10.5281/zenodo.23965486](https://doi.org/10.5281/zenodo.23965486)** · [record and files](https://zenodo.org/records/23965486) · [paper-specific evidence and verification limits](papers/OC3_C19_P92_history_steel/README.md).
+- C19's internal history mechanism and synthetic predictions do not establish robust external readout: its noise/unknown-gain observation gate **FAILed**. On **three P92 steel specimens** (630,582 time-series rows), a conventional two-branch Maxwell model had limited within-RF holdout success (NRMSE 0.02224), but unchanged-parameter RF-to-SLR/SLC transfer **FAILed**, as did the shared-parameter joint improvement test. No BIG-specific incremental physical prediction has been established. The published Japanese PDF's *post-download SHA-256 check remains open* (size/MD5 matched; no mismatch detected).
+
+These are **distinct model families and separate independent Zenodo records**, not new B-numbers or newer versions of B4/B42. The overall B42 scientific verdict **SCIENCE NONE** and earlier FAIL/INCONCLUSIVE states are unchanged.
+
+### Updated BIG-B5 preprint — v1.2 (1 November 2026)
+
+**Mobility-Dependent Free-Boundary Exponents in a Mixed-Gradient Numerical Field — revised source-linked replication and PDE limitations.**
+
+- [**Current B5 version-specific DOI: 10.5281/zenodo.23850139**](https://doi.org/10.5281/zenodo.23850139) · [English/Japanese papers and B5-only reproducibility supplement](https://zenodo.org/records/23850139) · CC BY 4.0.
+- [B5 research README](papers/B5_mobility_dependent_boundary_exponents/README.md) · [v1.2 mathematical/source audit](docs/B5_v1_2_source_replay_grid_and_fit_audit_2026_11_01.md) · [historical v1.1 dataset](https://doi.org/10.5281/zenodo.23381643) · [original v1](https://doi.org/10.5281/zenodo.20575991).
+
+Nine historical B5.11 finite-grid mobility outcomes and the effective
+boundary-exponent fits are retained; source-aligned independent
+same-scheme numerical replays succeeded for 9/9 cases, with
+FTZ/DAZ floating-point conditions disclosed. CP7 documents
+fit-definition sensitivity, grid/filter dependence of weak-boundary
+negative principal coefficients, and a **conditional fixed-profile
+L² semigroup-generation obstruction** for a separate positive
+smooth test field. The original elliptical nonlinear continuum
+initial-value problem, exact support-edge exponent and physical
+prediction are **not established**.
+
+### Updated BIG-B7 preprint — v1.1 (31 October 2026)
+
+**Free-Boundary Exponent Across a Runaway Transition — revised numerical and mathematical audit.**
+
+- [**Current B7 version-specific DOI: 10.5281/zenodo.23835715**](https://doi.org/10.5281/zenodo.23835715) · [English/Japanese papers and reproducibility ZIP](https://zenodo.org/records/23835715).
+- [B7 research README](papers/B7_boundary_exponent/README.md) · [v1.1 source and mathematical audit](docs/B7_v1_1_source_numerical_and_linearization_audit_2026_10_31.md) · [historical B7 DOI 10.5281/zenodo.20603601](https://doi.org/10.5281/zenodo.20603601).
+
+The historical gamma bracket and fitted boundary exponent remain **finite-grid,
+finite-time numerical observations**. The recovered source and subset trajectory
+replays support those archived calculations; grid/stencil sensitivity and a
+**conditional time-frozen linearization L2 semigroup obstruction** restrict
+continuum interpretation. No nonlinear PDE blow-up, continuum-critical gamma,
+universal exponent or independently calibrated physical instability is proven.
+
+### Updated BIG-B8 preprint — v0.3 (31 October 2026)
+
+**Boundary Anisotropy and Finite-Time Separatrix Thresholds — revised source and mathematical audit.**
+
+- [**Current B8 version-specific DOI: 10.5281/zenodo.23832946**](https://doi.org/10.5281/zenodo.23832946) · [English/Japanese manuscripts and reproducibility supplement](https://zenodo.org/records/23832946).
+- [B8 research summary](papers/B8_finite_time_separatrix/README.md) · [v0.3 mathematical/source audit](docs/B8_v0_3_source_and_mathematical_audit_2026_10_31.md) · [historical v0.2 documentation correction](docs/B8_documentation_correction_2026_10_15.md).
+
+B8's original shape-dependent thresholds are **finite-grid, finite-time numerical observations** under a box-projected scheme. The v0.3 audit preserves those results while documenting spatial-scheme sensitivity and a conditional time-frozen continuum-linearization well-posedness obstruction. It does **not** prove a nonlinear PDE blow-up, a universal separatrix, or external physical validity; it does not change separate later-study verdicts.
+
+### New independent preprint — Unified U0 and observer backaction (26 October 2026)
+
+**Boundary–Flow–History Coupling with Observer Backaction: Mathematical Structure, Numerical Verification, and Predictive Limits**  
+*Jun Lucis · Zenodo Preprint v1.0 · CC BY 4.0 for papers/new documentation*
+
+- **[Version-specific DOI: 10.5281/zenodo.23650894](https://doi.org/10.5281/zenodo.23650894)** · [All-version DOI](https://doi.org/10.5281/zenodo.23650893).
+- [Research scope, original numerical FAILs, observer R0–R2 and public reproduction files](papers/Unified_boundary_flow_history_observer/README.md) · [Publication map](docs/publication_map.md).
+
+This independent post-B42 candidate couples structural field, incompressible flow, internal history and thermal bookkeeping under explicit assumptions. **Observer backaction is a later extension to the originally passive-readout U0**, not part of its initial definition. Restricted analytical identities and internal numerical checks coexist with **P3.3a/P3.3b/P3.4 prospective synthetic prediction FAILs**; the observer QA passes do not change those outcomes. Equivalent ordinary internal-variable descriptions exist. **BIG-specific added predictive value is NOT DEMONSTRATED**, and no independently calibrated physical measurement or general sharp 2D support theorem is claimed.
+
+### New independent preprint — Fluid History (25 October 2026)
+
+**Boundary History and Observability in Classical Fluid Dynamics: Prospective Numerical Tests, Classical Comparators, and Predictive Limits**  
+*Jun Lucis · Zenodo Preprint v1.0*
+
+- **[Version-specific DOI: 10.5281/zenodo.23635004](https://doi.org/10.5281/zenodo.23635004)** · [All-version DOI](https://doi.org/10.5281/zenodo.23635003).
+- [Research scope, preserved FAIL/PASS results and reproduction guide](papers/Fluid_History_classical_NS/README.md) · [Publication map](docs/publication_map.md).
+
+This post-B42 study uses **ordinary Navier–Stokes/Newtonian fluid equations** to examine whether partial pressure observations can read out preparation history and predict later response. The prospective R4.4/R4.5 numerical tests passed their frozen gates; a **conventional A-optimal six-sector layout outperformed** an earlier six-sector candidate under simulated independent noise. Initial failures, post-outcome analyses and independent-replay limits remain explicit. **No BIG-specific physical law or additional predictive value over equally informed classical methods was demonstrated.** The archive is public on Zenodo; access to the author's private Drive is not required.
+
+</details>
 
 ## Explore the B-series and its records
 
