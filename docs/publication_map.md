@@ -64,6 +64,15 @@ Start here for the exact hidden-deadline threshold at every depth in the specifi
 
 - [*When Hidden Releases Force Labels to Agree: Exact Binary Capacity and Two Local-to-Global Obstructions*, v1.0](https://zenodo.org/records/25475271), Jun Lucis, 21 December 2026. [Version DOI: 10.5281/zenodo.25475271](https://doi.org/10.5281/zenodo.25475271). Integrated BIG-FOI preprint, Open Access, CC BY 4.0; English canonical paper and Japanese reference translation. It gives the exact all-depth capacity for two nominal releases two slots apart, with and without encoder-side knowledge of the clock offset. For three releases with prescribed word sets, two examples distinguish a forced equality within one release from an odd cycle after contraction. The examples concern assigning labels to fixed words, not capacity when three-release words are freely designed.
 
+##### From fixed words to freely designed codes
+
+The compatibility of prescribed words and the capacity of freely chosen words are different questions. Read these papers after *When Hidden Releases Force Labels to Agree*:
+
+1. [*When the Order of Hidden Releases Changes Capacity*](https://zenodo.org/records/25486524): a free-design comparison showing that reflecting the order of releases can change capacity even when pairwise gaps and capacities agree.
+2. [*Composing Overlapping Hidden-Release Blocks*](https://zenodo.org/records/25487084): exact boundary tests for one or two shared slots, separating composition of prescribed local codes from capacity comparisons under free design.
+3. [*How Far Must We Look to Compose Hidden-Release Codes?*](https://zenodo.org/records/25488923): an exact inspection range for composing fixed local word sets, with sharpness in the stated parameter region.
+4. [*The Exact Limiting Rate for Three Hidden Releases*, v1.0](https://zenodo.org/records/25496453) · [Version DOI](https://doi.org/10.5281/zenodo.25496453) · Jun Lucis, 22 December 2026. For freely designed binary words at nominal releases 0, 3, and 6, with an unknown offset in {0, 1}, the zero-error label capacity divided by 2^d converges to **14/27**. Allowing collisions between runs of the same label does not raise that limit. The all-depth weighted bound has a finite fixed-point certificate; the balanced capacity at each finite depth remains open. Unrefereed BIG-FOI technical preprint; English canonical text, Japanese reference translation, and JavaScript replay package; CC BY 4.0. No B-series number is assigned.
+
 #### BIG-FOI: When Timing Signals Complement Each Other
 
 **Jun Lucis**, *When Timing Signals Complement Each Other: A Sharp Period Threshold for Zero-Error Identification* (19 December 2026). Unrefereed technical note v0.4, Open Access, CC BY 4.0. [Zenodo record (PDF with JavaScript verification appendix)](https://zenodo.org/records/25403081) · [Version DOI: 10.5281/zenodo.25403081](https://doi.org/10.5281/zenodo.25403081).
