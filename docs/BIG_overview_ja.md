@@ -18,7 +18,7 @@
 3. **時刻と締切** — [Identical Pairwise Schedules, Different Retention Deadlines](https://zenodo.org/records/25319147)では、二つずつ見た開閉予定がすべて同じでも、必要な保持期限が変わります。[Consecutive Placements Are Extremal](https://zenodo.org/records/25433535)では、隠れた開示時刻のある二値模型で、一つの規則では対応できなくなる最小の予定数を、模型で許される全深さについて求めました。
 4. **通信・細胞記録との比較** — [通信の有限模型](https://zenodo.org/records/25434377)では、誤りを検知できるようにすべき受信枠の数を比較しました。[細胞の追跡記録](https://zenodo.org/records/25423396)では、時間と系譜の記録を同時に粗くすると見えなくなる変化を調べました。いずれも実通信での性能改善や、細胞の物理的な離脱・再接触を示したものではありません。
 
-隠れ締切の追補では、連続する開示時刻の列にもう一つ候補を加えるとき、誤りなく判定できる最も早い追加時刻を求めました。[技術系列の索引](publication_map.md#hidden-deadlines-technical-series)で、主定理・予約葉の論文・最新の追補を順にたどれます。
+隠れ締切の追補では、開示候補を一つ加えるときに誤りなく判定できる最も早い追加時刻を求めました。[新しい統合短報](https://zenodo.org/records/25475271)では、送信側が時計ずれを知るかどうかで識別できる数がどれだけ変わるかを厳密に求め、三つの開示を二つずつ検査するだけでは見落とす障害を示しました。[技術系列の索引](publication_map.md#hidden-deadlines-technical-series)から主定理・各追補・統合短報をたどれます。
 
 [系譜研究の論文索引](publication_map.md#lineage-research-sequence)に、原論文・旧版・追補をまとめています。
 
