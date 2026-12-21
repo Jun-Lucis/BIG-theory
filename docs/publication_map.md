@@ -55,6 +55,13 @@ Start here for the exact hidden-deadline threshold at every depth in the specifi
 
 **Earlier proofs and milestones:** [Hidden Deadlines and Lineage Preservation v0.3](https://zenodo.org/records/25408107) · [The Exact Threshold at Seven Slots](https://zenodo.org/records/25431156) · [Fibonacci-weight bounds and exact thresholds](https://zenodo.org/records/25432019), which also records the LP dual certificates. These records remain individually citable.
 
+#### Hidden Deadlines technical series
+
+*Consecutive Placements Are Extremal* gives the all-depth baseline for the specified label count. The following BIG-FOI companions extend the same line of work without adding B-series numbers:
+
+- [*Reserved Leaves and Feasibility in Binary Hidden Deadlines*, v1.2](https://zenodo.org/records/25455561): a general bound and exact classifications for one to four spare leaves. A distant possible release can rule out a common decision rule by reserving the all-zero observation path, even though the transmission windows do not overlap. [Versions](https://doi.org/10.5281/zenodo.25453232).
+- [*The Earliest Admissible Extra Release*, v1.0](https://zenodo.org/records/25469362): a separate supplement to *Reserved Leaves*. It gives an exact criterion and the earliest admissible time for one additional release after a consecutive block in the specified binary, noiseless model. English canonical text and Japanese reference translation are available in the same record.
+
 #### BIG-FOI: When Timing Signals Complement Each Other
 
 **Jun Lucis**, *When Timing Signals Complement Each Other: A Sharp Period Threshold for Zero-Error Identification* (19 December 2026). Unrefereed technical note v0.4, Open Access, CC BY 4.0. [Zenodo record (PDF with JavaScript verification appendix)](https://zenodo.org/records/25403081) · [Version DOI: 10.5281/zenodo.25403081](https://doi.org/10.5281/zenodo.25403081).
