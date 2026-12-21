@@ -57,10 +57,12 @@ Start here for the exact hidden-deadline threshold at every depth in the specifi
 
 #### Hidden Deadlines technical series
 
-*Consecutive Placements Are Extremal* gives the all-depth baseline for the specified label count. The following BIG-FOI companions extend the same line of work without adding B-series numbers:
+*Consecutive Placements Are Extremal* gives the all-depth baseline for the specified label count. The following BIG-FOI papers extend the same line of work without adding B-series numbers:
 
 - [*Reserved Leaves and Feasibility in Binary Hidden Deadlines*, v1.2](https://zenodo.org/records/25455561): a general bound and exact classifications for one to four spare leaves. A distant possible release can rule out a common decision rule by reserving the all-zero observation path, even though the transmission windows do not overlap. [Versions](https://doi.org/10.5281/zenodo.25453232).
 - [*The Earliest Admissible Extra Release*, v1.0](https://zenodo.org/records/25469362): a separate supplement to *Reserved Leaves*. It gives an exact criterion and the earliest admissible time for one additional release after a consecutive block in the specified binary, noiseless model. English canonical text and Japanese reference translation are available in the same record.
+
+- [*When Hidden Releases Force Labels to Agree: Exact Binary Capacity and Two Local-to-Global Obstructions*, v1.0](https://zenodo.org/records/25475271), Jun Lucis, 21 December 2026. [Version DOI: 10.5281/zenodo.25475271](https://doi.org/10.5281/zenodo.25475271). Integrated BIG-FOI preprint, Open Access, CC BY 4.0; English canonical paper and Japanese reference translation. It gives the exact all-depth capacity for two nominal releases two slots apart, with and without encoder-side knowledge of the clock offset. For three releases with prescribed word sets, two examples distinguish a forced equality within one release from an odd cycle after contraction. The examples concern assigning labels to fixed words, not capacity when three-release words are freely designed.
 
 #### BIG-FOI: When Timing Signals Complement Each Other
 
