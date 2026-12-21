@@ -28,7 +28,7 @@ The programme-wide preprint is a synthesis and a source guide; it does not super
 - [Zenodo record: English canonical text and Japanese reference translation](https://zenodo.org/records/25435411) · [DOI: 10.5281/zenodo.25435411](https://doi.org/10.5281/zenodo.25435411) · [Scope and related papers](docs/publication_map.md#big-b44-what-carries-an-individual-forward).
 - The paper asks what continues through change, what an observer can identify, and what can be identified in time to act. It synthesizes the lineage research within BIG, not the whole programme.
 
-For the finite-model results, see the [Hidden Deadlines technical series](docs/publication_map.md#hidden-deadlines-technical-series), including the exact threshold for admitting one additional release.
+For the finite-model results, see the [Hidden Deadlines technical series](docs/publication_map.md#hidden-deadlines-technical-series). The integrated preprint [*When Hidden Releases Force Labels to Agree*](https://zenodo.org/records/25475271) gives an exact two-release capacity and shows why fixed words can pass every pairwise test and still fail across three releases.
 
 Browse the [full publication map](docs/publication_map.md) or go directly to the [lineage research sequence](docs/publication_map.md#lineage-research-sequence).
 
