@@ -1,6 +1,14 @@
 # BIG Publication Map
 
 
+## Reading paths
+
+- **Programme overview:** [BIG-wide synthesis](https://zenodo.org/records/23486616), including preserved negative findings.
+- **Lineage and identification:** [BIG-B44](#big-b44-what-carries-an-individual-forward), an entry point for this research thread rather than a replacement for the programme overview.
+- **Exact finite-model results:** [all-depth hidden-deadline threshold](#consecutive-placements-are-extremal), [two-release divisibility and three-release capacity/parity](#from-fixed-words-to-freely-designed-codes).
+- **Technical follow-ons:** [observation and intervention](#5-observation-and-intervention), with fixed repetition distinguished from commuting interventions.
+- **Bridge and comparison:** [timed readout and the B38/B39 replay](#when-can-two-traces-still-be-read-together), as well as the separately scoped [communication and cell-record comparisons](#4-communication-and-cell-record-comparisons).
+
 ## BIG-B44: What Carries an Individual Forward?
 
 **Jun Lucis**, *What Carries an Individual Forward? Lineage, observation, and irreversible decisions in Boundary Information Geometry* (20 December 2026). Unrefereed synthesis preprint v1.0; Open Access, CC BY 4.0. [Zenodo record (English canonical text and Japanese reference translation)](https://zenodo.org/records/25435411) · [Version DOI: 10.5281/zenodo.25435411](https://doi.org/10.5281/zenodo.25435411).
@@ -94,6 +102,18 @@ In the stated finite boundary-network model, the smallest period at which two ti
 **Jun Lucis**, *What Remains Indistinguishable Under Intervention? Observation Windows, Read Budgets, and the Stability of Hidden Differences* (22 December 2026). Unrefereed BIG-FOI technical preprint v1.0, Open Access, CC BY 4.0. [Zenodo record (English canonical text and Japanese reference translation)](https://zenodo.org/records/25521048) · [Version DOI: 10.5281/zenodo.25521048](https://doi.org/10.5281/zenodo.25521048). A follow-on to [BIG-B44](#big-b44-what-carries-an-individual-forward), not a new B-series number.
 
 In the stated fair-bit model, the minimum exterior read budget for ruling out the all-one outcome while preserving each observation-window marginal is exact. With ten positions, width-eight windows, and one writable bit, one read suffices at an endpoint of a line and four are necessary on a circle; below threshold even the starting failure probability is unchanged. The paper also gives an improvement criterion for correlated finite laws and shows by a two-step example that one application of a marginal-preserving action does not certify its repeated use. These are finite-model results, not claims about physical interventions.
+
+#### What Can Still Be Read?
+
+**Jun Lucis**, *What Can Still Be Read? Memory, Intervention, and the Time to Identify*. Unrefereed technical preprint v1.0. [Zenodo / version DOI](https://doi.org/10.5281/zenodo.25524687). Studies how a first intervention can alter what a subsequent observation can reveal under fixed readout constraints. This is a finite-model result, not a claim about continued identity in a physical system.
+
+#### Higher-Order Exposure at Finite Observation Precision
+
+**Jun Lucis**, *Higher-Order Exposure at Finite Observation Precision: Commuting Interventions and the Dimension of Hidden Responses*. Unrefereed technical preprint v1.0. [Zenodo / version DOI](https://doi.org/10.5281/zenodo.25525676). Separates exact from approximate hidden-response dimension in a scalar-observation construction for commuting interventions. Composing distinct commuting interventions is not repetition of one rule.
+
+#### When Can Two Traces Still Be Read Together?
+
+**Jun Lucis**, *When Can Two Traces Still Be Read Together? Relative Time, Memory, and the Limits of Timed Readout* (23 December 2026). Unrefereed BIG-FOI preprint v1.0. [Zenodo / version DOI](https://doi.org/10.5281/zenodo.25546224). English canonical and Japanese reference PDFs (CC BY 4.0); replay code (MIT). This is a bridge from [BIG-B44](#big-b44-what-carries-an-individual-forward) to timed readout and older B38/B39 responses, not a new BIG-B number. In an equal two-value-read comparison, giving acquisition-time metadata reduced mean error by about 12.15% in a retrospective replay of 18 saved numerical response files; 84 of 972 conditions worsened. The arrival schedules were synthetic. This is not a revision of the earlier verdicts, an empirical result, or an exact-capacity theorem.
 
 ## Independent evolution-mathematics preprint — BIG-MATH-02 R8 v0.4.2 (2026-11-20)
 
