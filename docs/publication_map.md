@@ -7,6 +7,8 @@
 
 BIG-B44 distinguishes three questions: whether a lineage continues through change, whether an observer can identify that continuity, and whether the information is available in time to act. It brings together the D18 interface example, [exclusive handoff](#rerouting-is-not-replacement), finite timing models, and the [exact hidden-deadline threshold](#consecutive-placements-are-extremal). Communication and cell-record examples are comparisons, not physical or biological validation. The paper synthesizes one research thread within BIG; it does not replace the programme-wide preprint or the original technical papers.
 
+For the follow-on study of observation and action, read [*What Remains Indistinguishable Under Intervention?*](#what-remains-indistinguishable-under-intervention).
+
 ## Lineage research sequence
 
 These are separate models and comparisons, not successive versions of one model. For the synthesis, start with [BIG-B44](#big-b44-what-carries-an-individual-forward).
@@ -72,7 +74,7 @@ The compatibility of prescribed words and the capacity of freely chosen words ar
 1. [*When the Order of Hidden Releases Changes Capacity*](https://zenodo.org/records/25486524): a free-design comparison showing that reflecting the order of releases can change capacity even when pairwise gaps and capacities agree.
 2. [*Composing Overlapping Hidden-Release Blocks*](https://zenodo.org/records/25487084): exact boundary tests for one or two shared slots, separating composition of prescribed local codes from capacity comparisons under free design.
 3. [*How Far Must We Look to Compose Hidden-Release Codes?*](https://zenodo.org/records/25488923): an exact inspection range for composing fixed local word sets, with sharpness in the stated parameter region.
-4. [*The Exact Limiting Rate for Three Hidden Releases*, v1.0](https://zenodo.org/records/25496453) · [Version DOI](https://doi.org/10.5281/zenodo.25496453) · Jun Lucis, 22 December 2026. For freely designed binary words at nominal releases 0, 3, and 6, with an unknown offset in {0, 1}, the zero-error label capacity divided by 2^d converges to **14/27**. Allowing collisions between runs of the same label does not raise that limit. The all-depth weighted bound has a finite fixed-point certificate; the balanced capacity at each finite depth remains open. Unrefereed BIG-FOI technical preprint; English canonical text, Japanese reference translation, and JavaScript replay package; CC BY 4.0. No B-series number is assigned.
+4. [*Approaching a Hidden-Release Capacity: Rational Linear Programs, Periodic Mixtures, and a Parity Law for Three Hidden Releases*, v1.1](https://zenodo.org/records/25513063) · [Version DOI](https://doi.org/10.5281/zenodo.25513063) · Jun Lucis, 22 December 2026. For finite release and offset sets the paper gives a rational limiting rate for the strict collision-free class and finite approximating bounds for free design. At releases 0, 3, and 6 with offsets 0 or 1, the normalized limit is **14/27** in both classes. The deficit from the rounded leading term has parity-dependent linear coefficients, not an exact capacity at every finite depth. English canonical text, Japanese reference translation, and reproducibility package; CC BY 4.0. The [v1.0 record, *The Exact Limiting Rate for Three Hidden Releases*](https://doi.org/10.5281/zenodo.25496453), remains citable.
 
 #### BIG-FOI: When Timing Signals Complement Each Other
 
@@ -84,6 +86,14 @@ In the stated finite boundary-network model, the smallest period at which two ti
 
 - **Fewer Protected Slots with Release-Dependent Codes**, v1.0. [Zenodo record](https://zenodo.org/records/25434377). An exact finite comparison of protected receiver positions under specified error and timing assumptions, not a demonstrated saving in bandwidth or energy.
 - **Same Lineage, Unresolved Contact**, v1.0. [Zenodo record](https://zenodo.org/records/25423396). Temporal and lineage coarsening can jointly hide changes in tracked cell-contact records; those records do not establish physical detachment or reconnection.
+
+### 5. Observation and intervention
+
+#### What Remains Indistinguishable Under Intervention?
+
+**Jun Lucis**, *What Remains Indistinguishable Under Intervention? Observation Windows, Read Budgets, and the Stability of Hidden Differences* (22 December 2026). Unrefereed BIG-FOI technical preprint v1.0, Open Access, CC BY 4.0. [Zenodo record (English canonical text and Japanese reference translation)](https://zenodo.org/records/25521048) · [Version DOI: 10.5281/zenodo.25521048](https://doi.org/10.5281/zenodo.25521048). A follow-on to [BIG-B44](#big-b44-what-carries-an-individual-forward), not a new B-series number.
+
+In the stated fair-bit model, the minimum exterior read budget for ruling out the all-one outcome while preserving each observation-window marginal is exact. With ten positions, width-eight windows, and one writable bit, one read suffices at an endpoint of a line and four are necessary on a circle; below threshold even the starting failure probability is unchanged. The paper also gives an improvement criterion for correlated finite laws and shows by a two-step example that one application of a marginal-preserving action does not certify its repeated use. These are finite-model results, not claims about physical interventions.
 
 ## Independent evolution-mathematics preprint — BIG-MATH-02 R8 v0.4.2 (2026-11-20)
 
