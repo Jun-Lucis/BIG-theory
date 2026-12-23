@@ -43,6 +43,7 @@ Browse the [full publication map](docs/publication_map.md) or go directly to the
 | Exact results for hidden deadlines and release times | [Consecutive Placements Are Extremal](https://zenodo.org/records/25433535), the [two-release divisibility law](https://doi.org/10.5281/zenodo.25509049), and the [three-release capacity and parity law](https://doi.org/10.5281/zenodo.25513063) |
 | Observation and intervention | [What Remains Indistinguishable Under Intervention?](https://doi.org/10.5281/zenodo.25521048), then the [technical sequence](docs/publication_map.md#5-observation-and-intervention) |
 | A bridge from older BIG timing records to timed readout | [When Can Two Traces Still Be Read Together?](https://doi.org/10.5281/zenodo.25546224), a separate preprint with a retrospective B38/B39 replay, not a replacement for the exact-capacity papers |
+| Repeated readout on finite groups | [Repeated readout papers](docs/publication_map.md#repeated-readout-on-finite-groups): trial mixtures versus a fixed transition law. [Two Windows, Two Rounds v0.2](https://doi.org/10.5281/zenodo.25560231) gives sharp margins for two fixed windows on 31 states. |
 
 The [publication map](docs/publication_map.md#reading-paths) separates entry papers, technical follow-ons, and comparison records.
 
