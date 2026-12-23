@@ -21,6 +21,8 @@ BIG-B44は、**個が続くこと、続いた個を観測から識別できる�
 
 観測・介入の公開短報は、[次の観測での読出し](https://doi.org/10.5281/zenodo.25524687)と[可換介入の高次露出](https://doi.org/10.5281/zenodo.25525676)を分けています。[時刻付き読取りの橋渡し論文](https://doi.org/10.5281/zenodo.25546224)はB38・B39の保存波形への仮想到着の再生であり、確率模型の最適停止と旧資料での記述的比較を区別します。[目的別の読書案内](publication_map.md#reading-paths)も参照してください。
 
+[『二つの窓、二回の読出し』v0.2](https://doi.org/10.5281/zenodo.25560231)は、31状態・固定二窓・単一の遷移則に限定した厳密な二回読出しの結果です。試行間混合の結果とは[索引上でも区別](publication_map.md#repeated-readout-on-finite-groups)しています。
+
 ## 現在のprogramme-level結論
 
 > **BIGは、系固有の境界幾何・応答・履歴・branch structure・reconfigurationを比較するための共通形式言語を提供する。現時点の証拠は、programme全体に一つの普遍的定量境界則があることを確立していない。**
