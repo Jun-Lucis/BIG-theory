@@ -6,7 +6,7 @@
 - **Programme overview:** [BIG-wide synthesis](https://zenodo.org/records/23486616), including preserved negative findings.
 - **Lineage and identification:** [BIG-B44](#big-b44-what-carries-an-individual-forward), an entry point for this research thread rather than a replacement for the programme overview.
 - **Exact finite-model results:** [all-depth hidden-deadline threshold](#consecutive-placements-are-extremal), [two-release divisibility and three-release capacity/parity](#from-fixed-words-to-freely-designed-codes).
-- **Technical follow-ons:** [observation and intervention](#5-observation-and-intervention), with fixed repetition distinguished from commuting interventions.
+- **Technical follow-ons:** [observation and intervention](#5-observation-and-intervention), and [repeated readout on finite groups](#repeated-readout-on-finite-groups).
 - **Bridge and comparison:** [timed readout and the B38/B39 replay](#when-can-two-traces-still-be-read-together), as well as the separately scoped [communication and cell-record comparisons](#4-communication-and-cell-record-comparisons).
 
 ## BIG-B44: What Carries an Individual Forward?
@@ -114,6 +114,13 @@ In the stated fair-bit model, the minimum exterior read budget for ruling out th
 #### When Can Two Traces Still Be Read Together?
 
 **Jun Lucis**, *When Can Two Traces Still Be Read Together? Relative Time, Memory, and the Limits of Timed Readout* (23 December 2026). Unrefereed BIG-FOI preprint v1.0. [Zenodo / version DOI](https://doi.org/10.5281/zenodo.25546224). English canonical and Japanese reference PDFs (CC BY 4.0); replay code (MIT). This is a bridge from [BIG-B44](#big-b44-what-carries-an-individual-forward) to timed readout and older B38/B39 responses, not a new BIG-B number. In an equal two-value-read comparison, giving acquisition-time metadata reduced mean error by about 12.15% in a retrospective replay of 18 saved numerical response files; 84 of 972 conditions worsened. The arrival schedules were synthetic. This is not a revision of the earlier verdicts, an empirical result, or an exact-capacity theorem.
+
+### Repeated readout on finite groups
+
+- [*Zero Anchors and Repeated Readout*, v0.2](https://doi.org/10.5281/zenodo.25552611): contrasts cancellation across trial mixtures with nonnegative readout for centered kernels.
+- [*When a Hidden Difference Returns*, v0.2](https://doi.org/10.5281/zenodo.25557051): extends the cancellation mechanism to finite groups under the stated symmetry conditions, with sharp finite-mixture results in the prime index-three setting.
+- [*Two Windows, Two Rounds: Sharp Readout Margins for a Fixed Pair of Windows on 31 States*, v0.2](https://doi.org/10.5281/zenodo.25560231), Jun Lucis (23 December 2026): analytic sharp margins for a single fixed increment law, comparing exact first-round agreement with a relaxed two-round minimax criterion. The windows and kernel family are fixed; this is not a result about optimal window placement or mixtures across trials. English canonical and Japanese reference PDFs (CC BY 4.0) and replay code (MIT). Independent BIG-FOI preprint, with no new BIG-B number.
+
 
 ## Independent evolution-mathematics preprint — BIG-MATH-02 R8 v0.4.2 (2026-11-20)
 
