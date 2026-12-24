@@ -121,6 +121,13 @@ In the stated fair-bit model, the minimum exterior read budget for ruling out th
 - [*When a Hidden Difference Returns*, v0.2](https://doi.org/10.5281/zenodo.25557051): extends the cancellation mechanism to finite groups under the stated symmetry conditions, with sharp finite-mixture results in the prime index-three setting.
 - [*Two Windows, Two Rounds: Sharp Readout Margins for a Fixed Pair of Windows on 31 States*, v0.2](https://doi.org/10.5281/zenodo.25560231), Jun Lucis (23 December 2026): analytic sharp margins for a single fixed increment law, comparing exact first-round agreement with a relaxed two-round minimax criterion. The windows and kernel family are fixed; this is not a result about optimal window placement or mixtures across trials. English canonical and Japanese reference PDFs (CC BY 4.0) and replay code (MIT). Independent BIG-FOI preprint, with no new BIG-B number.
 
+#### Arrival and reflection on binary circles
+
+Two independent, unrefereed BIG-FOI preprints by Jun Lucis (24 December 2026). Both compare landing probabilities in a fixed uniform binary-increment walk, not complete path histories. PDFs contain English main text and a Japanese research summary (CC BY 4.0); the separate Python replay code is MIT-licensed. Neither record introduces a new BIG-B number.
+
+- [*Arrival Before Distinction: Local-Pattern Guarantees for Repeated Readout on Binary Circles*, v0.3](https://doi.org/10.5281/zenodo.25588873): matching counts of cyclic patterns of length `s+1` guarantee equality through `s` jumps after first arrival for any two nonzero destinations; for reflected pairs, length `s` suffices. These are sufficient conditions at arbitrary bit weight, not an exact first-difference formula.
+- [*When Three Gaps Reveal Orientation: Exact Reflection Delay for Three Occupied Bits on a Binary Circle*, v0.1](https://doi.org/10.5281/zenodo.25588890): with exactly three occupied bits and distinct sorted gaps `a<b<c`, reflection first changes the landing probability at jump `t=2a+b+3`. The signed ordered-path gap in the stated orientation is `t!/(45·3^(a−1))`. Tied gaps give equality at every jump by rotation. This exact classification is restricted to three occupied bits.
+
 
 ## Independent evolution-mathematics preprint — BIG-MATH-02 R8 v0.4.2 (2026-11-20)
 
