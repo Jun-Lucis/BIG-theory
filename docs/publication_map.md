@@ -10,6 +10,50 @@
 - **Technical follow-ons:** [observation and intervention](#5-observation-and-intervention), and [repeated readout on finite groups](#repeated-readout-on-finite-groups).
 - **Bridge and comparison:** [timed readout and the B38/B39 replay](#when-can-two-traces-still-be-read-together), as well as the separately scoped [communication and cell-record comparisons](#4-communication-and-cell-record-comparisons).
 
+## How the papers connect
+
+This is a map of reading paths, not a derivation of one model from another. **Solid arrows** mean “read next within this thread”. **Dashed lines** mark a shared research question, not a theorem transfer or physical equivalence.
+
+```mermaid
+flowchart TB
+    B44["BIG-B44: what carries an individual forward?"]
+
+    subgraph P["Continuous interfaces"]
+      D18["D18: Which Zero Curve Survives?"]
+      TZ["Triple Zero: shape of the readout"]
+      TF["Two Frequencies: separate flux and reaction"]
+      D18 --> TZ --> TF
+    end
+
+    subgraph H["Hidden deadlines and timing"]
+      HD["Consecutive Placements: exact threshold"]
+      RL["Reserved Leaves: distant-release obstruction"]
+      DL["Divisibility Law: when timing collisions help"]
+      HD --> RL
+    end
+
+    subgraph O["Observed differences under intervention"]
+      WI["Intervention: what can change unseen?"]
+      RD["Repeated Readout: when does a hidden difference return?"]
+      BC["Binary circles: arrival before distinction"]
+      RD --> BC
+    end
+
+    B44 -.-> D18
+    B44 -.-> HD
+    B44 -.-> WI
+    RL -.-> DL
+    WI -.-> RD
+```
+
+**Text guide.**
+
+- **Continuity and identification:** [BIG-B44](#big-b44-what-carries-an-individual-forward) distinguishes what continues, what can be identified, and what can be identified in time.
+- **Continuous models:** [D18](#big-foi-d18-surviving-zero-curves) → [Triple Zero](#the-shape-of-readout-at-a-triple-zero) → [Two Frequencies](#two-frequencies-through-an-unknown-aperture). The last study changes the gradient-energy order and asks a separate inverse question; it does not extend the earlier branch-survival theorem.
+- **Deadlines and capacity:** [Consecutive Placements](#consecutive-placements-are-extremal) and [Reserved Leaves](#hidden-deadlines-technical-series) concern feasible rules under hidden deadlines. The [divisibility and three-release results](#from-fixed-words-to-freely-designed-codes) ask a related capacity question under separately specified coding assumptions.
+- **Intervention and repetition:** [Intervention](#5-observation-and-intervention), [Repeated Readout](#repeated-readout-on-finite-groups), and [Binary Circles](#arrival-and-reflection-on-binary-circles) distinguish changing a system, observing repeated evolution, and separating two destinations after arrival. These finite models are not reductions of the continuous PDE.
+- **Earlier work and evidence:** The [programme-wide preprint](#programme-wide-flagship-preprint-2026-10-20) and the records below retain the earlier numerical studies, negative results, and unresolved physical-calibration questions.
+
 ## BIG-B44: What Carries an Individual Forward?
 
 **Jun Lucis**, *What Carries an Individual Forward? Lineage, observation, and irreversible decisions in Boundary Information Geometry* (20 December 2026). Unrefereed synthesis preprint v1.0; Open Access, CC BY 4.0. [Zenodo record (English canonical text and Japanese reference translation)](https://zenodo.org/records/25435411) · [Version DOI: 10.5281/zenodo.25435411](https://doi.org/10.5281/zenodo.25435411).
