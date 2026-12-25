@@ -1,5 +1,25 @@
 # 境界情報幾何学（BIG）日本語概要
 
+[English README](../README.md) · [出版マップ](publication_map.md) · [BIG全体総説](https://zenodo.org/records/23486616)
+
+**変化の中で何が続き、その違いをいつ、どう読めるのか。**
+
+境界情報幾何学（BIG）は、境界・履歴・観測のしかたが、何を残し、何を見分けられるかにどう関わるかを探る Jun Lucis の研究プログラムです。連続方程式、有限模型、数値検証は、それぞれ別の設定を扱っています。
+
+![BIG研究マップ：個と系譜、境界と連続モデル、締切と識別、反復と介入。各項目のリンクは直下にあります。](figures/big-research-map-ja.png)
+
+## 問いから選ぶ4つの入口
+
+1. **個と系譜。** 何が実際に続き、何を見分けられ、何が決定に間に合うのか。[BIG-B44](https://zenodo.org/records/25435411)から。
+2. **境界と連続モデル。** [三重零点の読出しの形](https://zenodo.org/records/25616713)は、較正した比較で、読出し核の形とどちらの零点枝が残るかを結びます。[未知の開口を通した二つの周波数](publication_map.md#two-frequencies-through-an-unknown-aperture)は、別の六次勾配エネルギーの模型で、未知の共通開口があっても流束と反応を分けられる条件を調べます。
+3. **締切と識別。** [連続配置の極値定理](https://zenodo.org/records/25433535)は、二進模型の隠れた締切に厳密な閾値を与えます。[二開示の整除則](https://zenodo.org/records/25509049)は、時刻の衝突が容量を増やす条件を示します。
+4. **反復と介入。** [隠れた差が戻るとき](https://zenodo.org/records/25557051)は、反復で差が見える条件を調べます。[介入しても何が区別できないか](https://zenodo.org/records/25521048)は、観測窓を保ったまま何を変えられるかを問います。
+
+**証拠の範囲。** 定理は各模型内の結果です。数値検証と物理的実証を区別し、BIG固有の物理法則が独立較正・実証されたとは主張しません。成功だけでなく負の結果・未確定も、[出版マップ](publication_map.md)と下の研究記録に残しています。
+
+<details>
+<summary>詳しい日本語概要、従来の研究経緯と関連資料</summary>
+
 境界情報幾何学（Boundary Information Geometry、BIG）は、Jun Lucisによる数理・数値研究です。境界を単なる輪郭ではなく、系を区別し、外部との相互作用や変化をつなぐものとして捉えます。その視点がどこまで役立つかを、連続場の模型と、境界・関係だけを置く有限模型など、別々の設定で検査しています。
 
 ## はじめに読む二本
@@ -414,3 +434,5 @@ BIGを短く説明する場合は、次の表現が適しています。
 * Main README: `../README.md`
 * Publication map: `publication_map.md`
 * Limitations and scope: `limitations.md`
+
+</details>

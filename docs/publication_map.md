@@ -4,6 +4,7 @@
 ## Reading paths
 
 - **Programme overview:** [BIG-wide synthesis](https://zenodo.org/records/23486616), including preserved negative findings.
+- **Continuous interfaces and readout:** [D18 and follow-ons](#1-interfaces-and-survival), including [triple-zero kernel shape](#the-shape-of-readout-at-a-triple-zero) and the [two-frequency aperture study](#two-frequencies-through-an-unknown-aperture).
 - **Lineage and identification:** [BIG-B44](#big-b44-what-carries-an-individual-forward), an entry point for this research thread rather than a replacement for the programme overview.
 - **Exact finite-model results:** [all-depth hidden-deadline threshold](#consecutive-placements-are-extremal), [two-release divisibility and three-release capacity/parity](#from-fixed-words-to-freely-designed-codes).
 - **Technical follow-ons:** [observation and intervention](#5-observation-and-intervention), and [repeated readout on finite groups](#repeated-readout-on-finite-groups).
@@ -34,6 +35,14 @@ For a fixed one-dimensional scalar reaction–diffusion equation, the constructi
 **Jun Lucis**, *Certified Survivor Exchange on a Finite Interval* (16 December 2026). Unreviewed technical report v1.0; a separate supplement to the preprint above. [Zenodo record (report and replay ZIP)](https://zenodo.org/records/25258507) · [Version DOI: 10.5281/zenodo.25258507](https://doi.org/10.5281/zenodo.25258507).
 
 For the specified finite-interval configuration, reversing the signs of two perturbations located on the same side exchanges which initial zero curve survives the first collision. The two collision times lie in `24.7107 < t < 24.7198`; the result remains valid when the integrated amplitude in each window is varied independently by up to `3.1 × 10⁻¹¹`. The replay verifies the verdict from frozen certification inputs; it does not regenerate all continuous residual data. No external peer review or physical validation is claimed.
+
+#### The Shape of Readout at a Triple Zero
+
+**Jun Lucis**, v1.0, unrefereed BIG-FOI preprint, CC BY 4.0 for the text and figures. [Zenodo](https://zenodo.org/records/25616713) · [Version DOI](https://doi.org/10.5281/zenodo.25616713). At a triple zero the quartic-gradient correction changes the shape of the normalized readout kernel beyond its variance. In a calibrated comparison, nine model-baseline-subtracted readings can agree while opposite outer branches survive. This does not assert equality of raw observations or experimental detection.
+
+#### Two Frequencies Through an Unknown Aperture
+
+**Jun Lucis**, v1.0, unrefereed BIG-FOI preprint, CC BY 4.0. [Zenodo](https://zenodo.org/records/25621058) · [Version DOI](https://doi.org/10.5281/zenodo.25621058). In a distinct sixth-degree-gradient model, flux and cubic reaction both change readout shape at order τ⁴. With two known dilations of a shared independent aperture and nonzero aperture factors, any two distinct probes in the stated low-frequency band separate the leading amplitudes. A single reaction-nulling probe outside the band has one blind width ratio. This is a leading-order identifiability result, not a guarantee of experimental robustness. No new BIG-B number is assigned.
 
 ### 2. Exclusive handoff
 

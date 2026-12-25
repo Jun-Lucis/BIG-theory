@@ -1,5 +1,25 @@
 # Boundary Information Geometry (BIG)
 
+[日本語で読む](docs/BIG_overview_ja.md) · [Full publication map](docs/publication_map.md) · [Programme overview](https://zenodo.org/records/23486616)
+
+**What carries forward through change, and when can we read the difference?**
+
+Boundary Information Geometry (BIG) is an exploratory research programme by Jun Lucis. It studies how boundaries, histories, and observation rules affect what persists and what can be identified. The continuous, finite, and numerical studies below use distinct models.
+
+![BIG research map: lineage, interfaces and PDEs, deadlines, and repetition and intervention. The reading links follow below.](docs/figures/big-research-map-en.png)
+
+## Four ways into the research
+
+1. **Lineage and individuality.** What actually continues through change, what can an observer identify, and what can be identified in time to act? Start with [BIG-B44: What Carries an Individual Forward?](https://zenodo.org/records/25435411).
+2. **Interfaces and continuous models.** [The Shape of Readout at a Triple Zero](https://zenodo.org/records/25616713) links readout shape to which zero curve survives in a calibrated comparison. [Two Frequencies Through an Unknown Aperture](docs/publication_map.md#two-frequencies-through-an-unknown-aperture) asks when flow and reaction can be distinguished despite a common unknown aperture in a separate sixth-degree-gradient model.
+3. **Deadlines and identification.** [Consecutive Placements Are Extremal](https://zenodo.org/records/25433535) gives an exact hidden-deadline threshold in a binary model. [The two-release divisibility law](https://zenodo.org/records/25509049) asks when timing collisions can increase capacity.
+4. **Repetition and intervention.** [When a Hidden Difference Returns](https://zenodo.org/records/25557051) studies when a hidden difference becomes visible under repeated readout. [What Remains Indistinguishable Under Intervention?](https://zenodo.org/records/25521048) asks what can change while selected observations stay the same.
+
+**Evidence and reproducibility.** Theorems are scoped to their models; numerical results are not physical validation. No independently calibrated BIG-specific physical law has been established. The [limitations](docs/limitations.md), [full publication map](docs/publication_map.md), and research record below preserve negative and inconclusive outcomes alongside positive results. Cite the version-specific DOI from the map.
+
+<details>
+<summary>Expanded research overview, earlier results, and publication notices</summary>
+
 **Boundary Information Geometry (BIG)** is an exploratory mathematical and numerical research programme by **Jun Lucis**, an independent researcher. It investigates explicitly specified boundaries and boundary-related observables in reduced models: localized field profiles, competing geometric costs, interactions, retained history, and finite-window response geometry.
 
 These studies are **distinct model families, not one universal governing equation**. The published record contains both successful restricted numerical tests and retained **FAIL**, **INCONCLUSIVE**, and not-run outcomes. A BIG-specific physical law distinguished from equally informed conventional models has **not** been independently calibrated or experimentally established.
@@ -211,3 +231,5 @@ An unreviewed technical note documenting history-dependent state preparation and
 The accompanying package supports saved-data reaggregation, not independent ODE reproduction or experimental validation.
 
 **Zenodo DOI:** [10.5281/zenodo.24972271](https://doi.org/10.5281/zenodo.24972271)
+
+</details>
