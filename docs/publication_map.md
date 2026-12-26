@@ -3,6 +3,7 @@
 
 ## Reading paths
 
+- **日本語で読む / Japanese introduction:** [はじめてのBIG・B16とB17の動画に対応する資料](start_here_ja.md).
 - **Programme overview:** [BIG-wide synthesis](https://zenodo.org/records/23486616), including preserved negative findings.
 - **Continuous interfaces and readout:** [D18 and follow-ons](#1-interfaces-and-survival), including [triple-zero kernel shape](#the-shape-of-readout-at-a-triple-zero) and the [two-frequency aperture study](#two-frequencies-through-an-unknown-aperture).
 - **Lineage and identification:** [BIG-B44](#big-b44-what-carries-an-individual-forward), an entry point for this research thread rather than a replacement for the programme overview.

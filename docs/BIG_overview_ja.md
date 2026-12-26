@@ -1,10 +1,12 @@
 # 境界情報幾何学（BIG）日本語概要
 
-[English README](../README.md) · [出版マップ](publication_map.md) · [BIG全体総説](https://zenodo.org/records/23486616)
+[English README](../README.md) · [はじめての方・動画から来た方へ](start_here_ja.md) · [出版マップ](publication_map.md) · [BIG全体総説](https://zenodo.org/records/23486616)
 
 **変化の中で何が続き、その違いをいつ、どう読めるのか。**
 
 境界情報幾何学（BIG）は、境界・履歴・観測のしかたが、何を残し、何を見分けられるかにどう関わるかを探る Jun Lucis の研究プログラムです。連続方程式、有限模型、数値検証は、それぞれ別の設定を扱っています。
+
+**動画の続きを読みたい方へ。** [B16：痕跡は、次の応えを変える？](start_here_ja.md#big-b16) · [B17：今の境界で、何が読める？](start_here_ja.md#big-b17)
 
 ![BIG研究マップ：個と系譜、境界と連続モデル、締切と識別、反復と介入。各項目のリンクは直下にあります。](figures/big-research-map-ja.png)
 
