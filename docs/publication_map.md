@@ -5,7 +5,7 @@
 
 - **日本語で読む / Japanese introduction:** [はじめてのBIG・B16とB17の動画に対応する資料](start_here_ja.md).
 - **Programme overview:** [BIG-wide synthesis](https://zenodo.org/records/23486616), including preserved negative findings.
-- **Continuous interfaces and readout:** [D18 and follow-ons](#1-interfaces-and-survival), including [triple-zero kernel shape](#the-shape-of-readout-at-a-triple-zero) and the [two-frequency aperture study](#two-frequencies-through-an-unknown-aperture).
+- **Continuous interfaces and readout:** [D18 and follow-ons](#1-interfaces-and-survival), including [triple-zero kernel shape](#the-shape-of-readout-at-a-triple-zero) and two follow-ons: [two-frequency identifiability](#two-frequencies-through-an-unknown-aperture) and [sample complexity through an aperture](#aperture-width-and-the-cost-of-reading-a-triple-zero).
 - **Lineage and identification:** [BIG-B44](#big-b44-what-carries-an-individual-forward), an entry point for this research thread rather than a replacement for the programme overview.
 - **Exact finite-model results:** [all-depth hidden-deadline threshold](#consecutive-placements-are-extremal), [two-release divisibility and three-release capacity/parity](#from-fixed-words-to-freely-designed-codes).
 - **Technical follow-ons:** [observation and intervention](#5-observation-and-intervention), and [repeated readout on finite groups](#repeated-readout-on-finite-groups).
@@ -23,7 +23,8 @@ flowchart TB
       D18["D18: Which Zero Curve Survives?"]
       TZ["Triple Zero: shape of the readout"]
       TF["Two Frequencies: separate flux and reaction"]
-      D18 --> TZ --> TF
+      AP["Aperture Width: how many samples?"]
+      D18 --> TZ --> TF --> AP
     end
 
     subgraph H["Hidden deadlines and timing"]
@@ -50,7 +51,7 @@ flowchart TB
 **Text guide.**
 
 - **Continuity and identification:** [BIG-B44](#big-b44-what-carries-an-individual-forward) distinguishes what continues, what can be identified, and what can be identified in time.
-- **Continuous models:** [D18](#big-foi-d18-surviving-zero-curves) → [Triple Zero](#the-shape-of-readout-at-a-triple-zero) → [Two Frequencies](#two-frequencies-through-an-unknown-aperture). The last study changes the gradient-energy order and asks a separate inverse question; it does not extend the earlier branch-survival theorem.
+- **Continuous models:** [D18](#big-foi-d18-surviving-zero-curves) → [Triple Zero](#the-shape-of-readout-at-a-triple-zero) → [Two Frequencies](#two-frequencies-through-an-unknown-aperture) → [Aperture Width](#aperture-width-and-the-cost-of-reading-a-triple-zero). The last two studies use a sixth-degree gradient-energy model. They move from identifiability to sample complexity, not to an extension of the earlier branch-survival theorem.
 - **Deadlines and capacity:** [Consecutive Placements](#consecutive-placements-are-extremal) and [Reserved Leaves](#hidden-deadlines-technical-series) concern feasible rules under hidden deadlines. The [divisibility and three-release results](#from-fixed-words-to-freely-designed-codes) ask a related capacity question under separately specified coding assumptions.
 - **Intervention and repetition:** [Intervention](#5-observation-and-intervention), [Repeated Readout](#repeated-readout-on-finite-groups), and [Binary Circles](#arrival-and-reflection-on-binary-circles) distinguish changing a system, observing repeated evolution, and separating two destinations after arrival. These finite models are not reductions of the continuous PDE.
 - **Earlier work and evidence:** The [programme-wide preprint](#programme-wide-flagship-preprint-2026-10-20) and the records below retain the earlier numerical studies, negative results, and unresolved physical-calibration questions.
@@ -88,6 +89,10 @@ For the specified finite-interval configuration, reversing the signs of two pert
 #### Two Frequencies Through an Unknown Aperture
 
 **Jun Lucis**, v1.0, unrefereed BIG-FOI preprint, CC BY 4.0. [Zenodo](https://zenodo.org/records/25621058) · [Version DOI](https://doi.org/10.5281/zenodo.25621058). In a distinct sixth-degree-gradient model, flux and cubic reaction both change readout shape at order τ⁴. With two known dilations of a shared independent aperture and nonzero aperture factors, any two distinct probes in the stated low-frequency band separate the leading amplitudes. A single reaction-nulling probe outside the band has one blind width ratio. This is a leading-order identifiability result, not a guarantee of experimental robustness. No new BIG-B number is assigned.
+
+#### Aperture Width and the Cost of Reading a Triple Zero
+
+**Jun Lucis**, v1.0 (27 December 2026), unrefereed BIG-FOI preprint. Text and figures: CC BY 4.0. [Zenodo record: English main text and Japanese reference translation](https://zenodo.org/records/25672853) · [Version DOI: 10.5281/zenodo.25672853](https://doi.org/10.5281/zenodo.25672853). With known baseline diffusivity and a fixed ratio between two widths of a shared aperture, variance and fourth cumulant give the upper bound, and an equal-variance PDE pair with a common Gaussian aperture gives the full-sample lower bound. For the stated classes, the matched short-time scale is `τ⁻⁸(1 + h²/(2a₀τ))⁴`: `τ⁻¹²` at fixed physical width and `τ⁻⁸` at or below the diffusion length. This is a theoretical sample scale, not an absolute count for an apparatus or an experimental result. Standalone follow-on; no new BIG-B number.
 
 ### 2. Exclusive handoff
 
