@@ -13,7 +13,7 @@
 ## 問いから選ぶ4つの入口
 
 1. **個と系譜。** 何が実際に続き、何を見分けられ、何が決定に間に合うのか。[BIG-B44](https://zenodo.org/records/25435411)から。
-2. **境界と連続モデル。** [三重零点の読出しの形](https://zenodo.org/records/25616713)は、較正した比較で、読出し核の形とどちらの零点枝が残るかを結びます。[未知の開口を通した二つの周波数](publication_map.md#two-frequencies-through-an-unknown-aperture)は、別の六次勾配エネルギーの模型で、未知の共通開口があっても流束と反応を分けられる条件を調べます。
+2. **境界と連続モデル。** [三重零点の読出しの形](https://zenodo.org/records/25616713)は、較正した比較で、読出し核の形とどちらの零点枝が残るかを結びます。[未知の開口を通した二つの周波数](publication_map.md#two-frequencies-through-an-unknown-aperture)は、別の六次勾配エネルギーの模型で、未知の共通開口があっても流束と反応を分けられる条件を調べます。続く[開口幅と三重零点の読取りコスト](https://zenodo.org/records/25672853)は、**どれだけ測れば分けられるか**を問います。模型内での標本数の尺度は、開口を固定すると `τ⁻¹²`、拡散長以下まで狭めると `τ⁻⁸` です。実機に必要な回数を示すものではありません。[日本語参考訳（PDF）](https://zenodo.org/records/25672853/files/BIG_Aperture_and_Sampling_v1.0_JA.pdf?download=1)
 3. **締切と識別。** [連続配置の極値定理](https://zenodo.org/records/25433535)は、二進模型の隠れた締切に厳密な閾値を与えます。[二開示の整除則](https://zenodo.org/records/25509049)は、時刻の衝突が容量を増やす条件を示します。
 4. **反復と介入。** [隠れた差が戻るとき](https://zenodo.org/records/25557051)は、反復で差が見える条件を調べます。[介入しても何が区別できないか](https://zenodo.org/records/25521048)は、観測窓を保ったまま何を変えられるかを問います。
 
