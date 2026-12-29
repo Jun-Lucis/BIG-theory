@@ -1,6 +1,6 @@
 # Boundary Information Geometry (BIG)
 
-[日本語ではじめる](docs/start_here_ja.md) · [日本語の研究概要](docs/BIG_overview_ja.md) · [Full publication map](docs/publication_map.md) · [Programme overview](https://zenodo.org/records/23486616)
+[日本語ではじめる](docs/BIG_overview_ja.md) · [動画から来た方へ](docs/start_here_ja.md) · [Full publication map](docs/publication_map.md) · [Programme overview](https://zenodo.org/records/23486616)
 
 **動画から来た方へ：** [B16・B17を日本語で読む](docs/start_here_ja.md#動画から来た方へ)（図の元になった論文・再現資料への案内）
 

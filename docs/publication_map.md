@@ -3,7 +3,7 @@
 
 ## Reading paths
 
-- **日本語で読む / Japanese introduction:** [はじめてのBIG・B16とB17の動画に対応する資料](start_here_ja.md).
+- **日本語で読む / Japanese introduction:** [BIG日本語概要](BIG_overview_ja.md) · [動画から来た方へ：B16・B17の関連資料](start_here_ja.md).
 - **Programme overview:** [BIG-wide synthesis](https://zenodo.org/records/23486616), including preserved negative findings.
 - **Continuous interfaces and readout:** [D18 and follow-ons](#1-interfaces-and-survival), including [triple-zero kernel shape](#the-shape-of-readout-at-a-triple-zero) and two follow-ons: [two-frequency identifiability](#two-frequencies-through-an-unknown-aperture) and [sample complexity through an aperture](#aperture-width-and-the-cost-of-reading-a-triple-zero).
 - **Finite probes:** [What fixed widths can miss in nonlinear diffusion](#what-fixed-probes-miss-at-a-triple-zero) and [how precisely finite readings can locate a centroid](#sharp-centroid-readout-from-finite-probes) are companion studies in distinct models.
