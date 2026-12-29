@@ -6,6 +6,7 @@
 - **日本語で読む / Japanese introduction:** [はじめてのBIG・B16とB17の動画に対応する資料](start_here_ja.md).
 - **Programme overview:** [BIG-wide synthesis](https://zenodo.org/records/23486616), including preserved negative findings.
 - **Continuous interfaces and readout:** [D18 and follow-ons](#1-interfaces-and-survival), including [triple-zero kernel shape](#the-shape-of-readout-at-a-triple-zero) and two follow-ons: [two-frequency identifiability](#two-frequencies-through-an-unknown-aperture) and [sample complexity through an aperture](#aperture-width-and-the-cost-of-reading-a-triple-zero).
+- **Finite probes:** [What fixed widths can miss in nonlinear diffusion](#what-fixed-probes-miss-at-a-triple-zero) and [how precisely finite readings can locate a centroid](#sharp-centroid-readout-from-finite-probes) are companion studies in distinct models.
 - **Lineage and identification:** [BIG-B44](#big-b44-what-carries-an-individual-forward), an entry point for this research thread rather than a replacement for the programme overview.
 - **Exact finite-model results:** [all-depth hidden-deadline threshold](#consecutive-placements-are-extremal), [two-release divisibility and three-release capacity/parity](#from-fixed-words-to-freely-designed-codes).
 - **Technical follow-ons:** [observation and intervention](#5-observation-and-intervention), and [repeated readout on finite groups](#repeated-readout-on-finite-groups).
@@ -24,7 +25,11 @@ flowchart TB
       TZ["Triple Zero: shape of the readout"]
       TF["Two Frequencies: separate flux and reaction"]
       AP["Aperture Width: how many samples?"]
+      FP["Fixed Probes: same readings, different local outcomes"]
+      CR["Centroid Readout: accuracy from finite probes"]
       D18 --> TZ --> TF --> AP
+      TZ --> FP
+      FP -.-> CR
     end
 
     subgraph H["Hidden deadlines and timing"]
@@ -52,6 +57,7 @@ flowchart TB
 
 - **Continuity and identification:** [BIG-B44](#big-b44-what-carries-an-individual-forward) distinguishes what continues, what can be identified, and what can be identified in time.
 - **Continuous models:** [D18](#big-foi-d18-surviving-zero-curves) → [Triple Zero](#the-shape-of-readout-at-a-triple-zero) → [Two Frequencies](#two-frequencies-through-an-unknown-aperture) → [Aperture Width](#aperture-width-and-the-cost-of-reading-a-triple-zero). The last two studies use a sixth-degree gradient-energy model. They move from identifiability to sample complexity, not to an extension of the earlier branch-survival theorem.
+- **Finite probes:** [What Fixed Probes Miss at a Triple Zero](#what-fixed-probes-miss-at-a-triple-zero) branches from the triple-zero thread. [Sharp Centroid Readout from Finite Probes](#sharp-centroid-readout-from-finite-probes) studies a related centroid-recovery problem in a separate statistical model; its result does not depend on the PDE theorem.
 - **Deadlines and capacity:** [Consecutive Placements](#consecutive-placements-are-extremal) and [Reserved Leaves](#hidden-deadlines-technical-series) concern feasible rules under hidden deadlines. The [divisibility and three-release results](#from-fixed-words-to-freely-designed-codes) ask a related capacity question under separately specified coding assumptions.
 - **Intervention and repetition:** [Intervention](#5-observation-and-intervention), [Repeated Readout](#repeated-readout-on-finite-groups), and [Binary Circles](#arrival-and-reflection-on-binary-circles) distinguish changing a system, observing repeated evolution, and separating two destinations after arrival. These finite models are not reductions of the continuous PDE.
 - **Earlier work and evidence:** The [programme-wide preprint](#programme-wide-flagship-preprint-2026-10-20) and the records below retain the earlier numerical studies, negative results, and unresolved physical-calibration questions.
@@ -93,6 +99,14 @@ For the specified finite-interval configuration, reversing the signs of two pert
 #### Aperture Width and the Cost of Reading a Triple Zero
 
 **Jun Lucis**, v1.0 (27 December 2026), unrefereed BIG-FOI preprint. Text and figures: CC BY 4.0. [Zenodo record: English main text and Japanese reference translation](https://zenodo.org/records/25672853) · [Version DOI: 10.5281/zenodo.25672853](https://doi.org/10.5281/zenodo.25672853). With known baseline diffusivity and a fixed ratio between two widths of a shared aperture, variance and fourth cumulant give the upper bound, and an equal-variance PDE pair with a common Gaussian aperture gives the full-sample lower bound. For the stated classes, the matched short-time scale is `τ⁻⁸(1 + h²/(2a₀τ))⁴`: `τ⁻¹²` at fixed physical width and `τ⁻⁸` at or below the diffusion length. This is a theoretical sample scale, not an absolute count for an apparatus or an experimental result. Standalone follow-on; no new BIG-B number.
+
+#### What Fixed Probes Miss at a Triple Zero
+
+**Jun Lucis**, v1.0 (29 December 2026), unrefereed BIG-FOI preprint; no new BIG-B number. [Zenodo: English main text, Japanese reference translation, and reproduction archive](https://zenodo.org/records/25750036) · [Version DOI: 10.5281/zenodo.25750036](https://doi.org/10.5281/zenodo.25750036). Text, figures and verification output: CC BY 4.0; executable scripts: MIT. For any finite set of prescribed widths, two backgrounds can have identical finite-amplitude center readings at those widths yet leave opposite local zero branches at a withheld width after a shared vertical shift. A separate exact-data result identifies the finite radial energy measure away from the origin from a continuum of widths, but only for the limiting quadratic readout. No noisy stability or finite-amplitude continuum inversion is claimed.
+
+#### Sharp Centroid Readout from Finite Probes
+
+**Jun Lucis**, v1.0 (29 December 2026), unrefereed BIG-FOI preprint; no new BIG-B number. [Zenodo: English main text, Japanese reference translation, and reproduction archive](https://zenodo.org/records/25748072) · [Version DOI: 10.5281/zenodo.25748072](https://doi.org/10.5281/zenodo.25748072). Text, figures and verification output: CC BY 4.0; executable scripts: MIT. For nonnegative measures on a shrinking interval with unknown total mass and bounded deterministic measurement error, the paper derives the sharp minimax rate for centroid recovery from finitely many smooth probes. At the crossover scale the leading intrinsic and noise constants add. Two tuned designs improve the order without adding a probe. The result does not concern recovery of the full measure or validation of an instrument.
 
 ### 2. Exclusive handoff
 
