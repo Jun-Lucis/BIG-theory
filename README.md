@@ -25,9 +25,11 @@ flowchart TD
     F["FOI: interfaces, deadlines, repetition, measurement"]
     L["B44: lineage, identification and availability"]
     R["B45: clocks, calibration and circular diffusion"]
+    MO["BIG-MO 01: mathematical observability"]
     Q --> A --> T --> X --> F --> L --> R
     T -.-> R
     X -.-> R
+    R -.-> MO
 ```
 
 Solid arrows describe the research trajectory; dashed arrows indicate retrospective connections between questions, not derivations of one model from another.
@@ -54,7 +56,7 @@ B45 is not a regrading of earlier tests, a numerical reanalysis that proves thei
 
 ### BIG-MO 01: mathematical structures as objects of observation
 
-[**Mathematical Structures as Objects of Observation: Exact readout costs in finite derivation networks**](https://doi.org/10.5281/zenodo.25787138) (30 December 2026, unrefereed preprint v1.0) opens a separate mathematical-observability thread. A verified derivation and knowledge of the network supporting it are different results. In a finite graph model, existence-only readout takes exactly half the central binomial coefficient in worst-case queries, while parity readout permits adjacency recovery with \(O(n\log n)\) queries, excluding signal-generation cost. Shared modules lead to cycle-space compatibility and distinct message and acquisition costs.
+[**Mathematical Structures as Objects of Observation: Exact readout costs in finite derivation networks**](https://doi.org/10.5281/zenodo.25787138) (30 December 2026, unrefereed preprint v1.0) opens a separate mathematical-observability thread. A verified derivation and knowledge of the network supporting it are different results. For labelled graphs on $n=2m$ vertices with odd $m\ge3$, distinguishing one even cycle from two odd cycles under a half-deletion cap takes exactly $\binom{2m}{m}/2$ existence-only queries in the worst case. Parity readout permits $O(n\log n)$ queries for adjacency recovery, excluding signal-generation cost. At $n=30$, the exact existence-only cost is 77,558,760 queries; pairwise parity tests recover the adjacency matrix using 435. Shared modules lead to cycle-space compatibility and distinct message and acquisition costs.
 
 The study extends the *question* of B44 and B45 to finite derivation networks; it neither proves a universal mathematical unification nor benchmarks Lean or AI systems. See the [publication map](docs/publication_map.md#big-mo-01-mathematical-structures-as-objects-of-observation). English canonical, Japanese reference and reproduction ZIP.
 
