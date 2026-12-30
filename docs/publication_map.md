@@ -8,6 +8,7 @@
 - **Continuous interfaces and readout:** [D18 and follow-ons](#1-interfaces-and-survival), including [triple-zero kernel shape](#the-shape-of-readout-at-a-triple-zero) and two follow-ons: [two-frequency identifiability](#two-frequencies-through-an-unknown-aperture) and [sample complexity through an aperture](#aperture-width-and-the-cost-of-reading-a-triple-zero).
 - **Finite probes:** [What fixed widths can miss in nonlinear diffusion](#what-fixed-probes-miss-at-a-triple-zero) and [how precisely finite readings can locate a centroid](#sharp-centroid-readout-from-finite-probes) are companion studies in distinct models.
 - **Lineage and identification:** [BIG-B44](#big-b44-what-carries-an-individual-forward), an entry point for this research thread rather than a replacement for the programme overview.
+- **Clocks and resonance:** [BIG-B45](#big-b45-readout-clocks-calibration-and-circular-diffusion), a scoped arithmetic comparison and circular-diffusion readout theorem.
 - **Exact finite-model results:** [all-depth hidden-deadline threshold](#consecutive-placements-are-extremal), [two-release divisibility and three-release capacity/parity](#from-fixed-words-to-freely-designed-codes).
 - **Technical follow-ons:** [observation and intervention](#5-observation-and-intervention), and [repeated readout on finite groups](#repeated-readout-on-finite-groups).
 - **Bridge and comparison:** [timed readout and the B38/B39 replay](#when-can-two-traces-still-be-read-together), as well as the separately scoped [communication and cell-record comparisons](#4-communication-and-cell-record-comparisons).
@@ -18,6 +19,7 @@ This is a map of reading paths, not a derivation of one model from another. **So
 
 ```mermaid
 flowchart TB
+    B45["BIG-B45: clocks, calibration and resonance"]
     B44["BIG-B44: what carries an individual forward?"]
 
     subgraph P["Continuous interfaces"]
@@ -46,6 +48,8 @@ flowchart TB
       RD --> BC
     end
 
+    B44 -.-> B45
+    B45 -.-> AP
     B44 -.-> D18
     B44 -.-> HD
     B44 -.-> WI
@@ -56,6 +60,7 @@ flowchart TB
 **Text guide.**
 
 - **Continuity and identification:** [BIG-B44](#big-b44-what-carries-an-individual-forward) distinguishes what continues, what can be identified, and what can be identified in time.
+- **Clocks, calibration and resonance:** [BIG-B45](#big-b45-readout-clocks-calibration-and-circular-diffusion) relates selected arithmetic conditions across distinct models and develops a sharp finite-band inverse problem for circular diffusion.
 - **Continuous models:** [D18](#big-foi-d18-surviving-zero-curves) → [Triple Zero](#the-shape-of-readout-at-a-triple-zero) → [Two Frequencies](#two-frequencies-through-an-unknown-aperture) → [Aperture Width](#aperture-width-and-the-cost-of-reading-a-triple-zero). The last two studies use a sixth-degree gradient-energy model. They move from identifiability to sample complexity, not to an extension of the earlier branch-survival theorem.
 - **Finite probes:** [What Fixed Probes Miss at a Triple Zero](#what-fixed-probes-miss-at-a-triple-zero) branches from the triple-zero thread. [Sharp Centroid Readout from Finite Probes](#sharp-centroid-readout-from-finite-probes) studies a related centroid-recovery problem in a separate statistical model; its result does not depend on the PDE theorem.
 - **Deadlines and capacity:** [Consecutive Placements](#consecutive-placements-are-extremal) and [Reserved Leaves](#hidden-deadlines-technical-series) concern feasible rules under hidden deadlines. The [divisibility and three-release results](#from-fixed-words-to-freely-designed-codes) ask a related capacity question under separately specified coding assumptions.
@@ -69,6 +74,12 @@ flowchart TB
 BIG-B44 distinguishes three questions: whether a lineage continues through change, whether an observer can identify that continuity, and whether the information is available in time to act. It brings together the D18 interface example, [exclusive handoff](#rerouting-is-not-replacement), finite timing models, and the [exact hidden-deadline threshold](#consecutive-placements-are-extremal). Communication and cell-record examples are comparisons, not physical or biological validation. The paper synthesizes one research thread within BIG; it does not replace the programme-wide preprint or the original technical papers.
 
 For the follow-on study of observation and action, read [*What Remains Indistinguishable Under Intervention?*](#what-remains-indistinguishable-under-intervention).
+
+## BIG-B45: Readout Clocks, Calibration and Circular Diffusion
+
+**Jun Lucis**, *BIG-B45: Readout Clocks, Calibration and Circular Diffusion* (30 December 2026). Unrefereed preprint v1.0; [Zenodo record](https://zenodo.org/records/25777074) · [Version DOI: 10.5281/zenodo.25777074](https://doi.org/10.5281/zenodo.25777074). English canonical paper, Japanese reference explanation, and reproducibility ZIP; text, figures and data CC BY 4.0, code MIT.
+
+Matched ratio parameters connect arithmetic conditions for independent-trial time budgets, approximate clock calibration, and isolated Fourier-shell conditioning. In the separate fixed-window circular-diffusion model (two signed readers, known zero mean, independent Gaussian records), the zero-delay ordinary hardest marginal shell fraction is approximately 0.7341 and the normalized logarithmic record-cost exponent is approximately 2.4104. Exponentially near-rational angles produce a band-dependent envelope, with an entry threshold, integer recurrence, and a recovery scale governed by the logarithm of the next convergent denominator. The results concern the specified models and asymptotic regime; they do not establish physical validation, a universal governing equation, or a revision of B42 `SCIENCE NONE`.
 
 ## Lineage research sequence
 

@@ -18,6 +18,8 @@ Boundary Information Geometry (BIG) is an exploratory research programme by Jun 
 3. **Deadlines and identification.** [Consecutive Placements Are Extremal](https://zenodo.org/records/25433535) gives an exact hidden-deadline threshold in a binary model. [The two-release divisibility law](https://zenodo.org/records/25509049) asks when timing collisions can increase capacity.
 4. **Repetition and intervention.** [When a Hidden Difference Returns](https://zenodo.org/records/25557051) studies when a hidden difference becomes visible under repeated readout. [What Remains Indistinguishable Under Intervention?](https://zenodo.org/records/25521048) asks what can change while selected observations stay the same.
 
+**BIG-B45 — Readout Clocks, Calibration and Circular Diffusion.** [New preprint (30 December 2026)](https://doi.org/10.5281/zenodo.25777074) connects arithmetic conditions for clock calibration, independent-trial time budgets and isolated Fourier-shell conditioning. In a separate circular-diffusion model it characterizes the record cost of near-resonance, including its band-dependent peaks and recovery. [Scope and results](docs/publication_map.md#big-b45-readout-clocks-calibration-and-circular-diffusion).
+
 **Evidence and reproducibility.** Theorems are scoped to their models; numerical results are not physical validation. No independently calibrated BIG-specific physical law has been established. The [limitations](docs/limitations.md), [full publication map](docs/publication_map.md), and research record below preserve negative and inconclusive outcomes alongside positive results. Cite the version-specific DOI from the map.
 
 <details>
@@ -57,12 +59,17 @@ For the finite-model results, see the [Hidden Deadlines technical series](docs/p
 
 Browse the [full publication map](docs/publication_map.md) or go directly to the [lineage research sequence](docs/publication_map.md#lineage-research-sequence).
 
+### BIG-B45 — Readout Clocks, Calibration and Circular Diffusion
+
+Jun Lucis · 30 December 2026 · Unrefereed preprint v1.0 · [English paper, Japanese reference explanation and replay ZIP](https://doi.org/10.5281/zenodo.25777074). The paper relates arithmetic conditions in three specified readout models and gives sharp finite-band record-cost asymptotics for a fixed-window circular diffusion model with two signed readers. It does not assert a single physical law or reverse the B42 negative verdicts. [Publication map](docs/publication_map.md#big-b45-readout-clocks-calibration-and-circular-diffusion).
+
 ### Reading paths — main results and supporting studies
 
 | If you are looking for… | Start with |
 | --- | --- |
 | The BIG programme and its evidence boundaries | The [programme-wide preprint](https://zenodo.org/records/23486616) |
 | Lineage, observation, and decisions in time | [BIG-B44](https://zenodo.org/records/25435411), the synthesis for this thread |
+| Readout clocks, calibration and resonance | [BIG-B45](https://doi.org/10.5281/zenodo.25777074) |
 | Exact results for hidden deadlines and release times | [Consecutive Placements Are Extremal](https://zenodo.org/records/25433535), the [two-release divisibility law](https://doi.org/10.5281/zenodo.25509049), and the [three-release capacity and parity law](https://doi.org/10.5281/zenodo.25513063) |
 | Observation and intervention | [What Remains Indistinguishable Under Intervention?](https://doi.org/10.5281/zenodo.25521048), then the [technical sequence](docs/publication_map.md#5-observation-and-intervention) |
 | A bridge from older BIG timing records to timed readout | [When Can Two Traces Still Be Read Together?](https://doi.org/10.5281/zenodo.25546224), a separate preprint with a retrospective B38/B39 replay, not a replacement for the exact-capacity papers |
