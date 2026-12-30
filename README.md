@@ -64,7 +64,7 @@ The study extends the *question* of B44 and B45 to finite derivation networks; i
 
 ### BIG-MO 02: when the best bit changes
 
-[**When the Best Bit Changes: A Noise-Driven Staircase in Reading Cycle Structure**](https://doi.org/10.5281/zenodo.25799593) (31 December 2026, unrefereed preprint v1.0) asks which single bit of an unlabelled induced-edge count best distinguishes one even cycle from two odd cycles under repeated noisy readout. The preferred bit changes with symmetric noise; the paper derives fixed-stage transitions and a logarithmic-scale terminal crossover at $1/(2\\sqrt{\\pi})$. This is a finite statistical model, not a claim about Lean's proof costs. English canonical text, Japanese reference translation, figures and verification code are included. Text, figures and data: CC BY 4.0; code: MIT.
+[**When the Best Bit Changes: A Noise-Driven Staircase in Reading Cycle Structure**](https://doi.org/10.5281/zenodo.25799593) (31 December 2026, unrefereed preprint v1.0) asks which single bit of an unlabelled induced-edge count best distinguishes one even cycle from two odd cycles under repeated noisy readout. The preferred bit changes with symmetric noise; the paper derives fixed-stage transitions and a logarithmic-scale terminal crossover at $1/(2\sqrt{\pi})$. This is a finite statistical model, not a claim about Lean's proof costs. English canonical text, Japanese reference translation, figures and verification code are included. Text, figures and data: CC BY 4.0; code: MIT.
 
 MO 01 studies active labelled queries; MO 02 studies random unlabelled samples and noisy one-bit readout. They share an observability question, not an identical observation model.
 
