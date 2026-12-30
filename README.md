@@ -25,9 +25,11 @@ flowchart TD
     F["FOI: interfaces, deadlines, repetition, measurement"]
     L["B44: lineage, identification and availability"]
     R["B45: clocks, calibration and circular diffusion"]
+    MO["BIG-MO 01: mathematical observability"]
     Q --> A --> T --> X --> F --> L --> R
     T -.-> R
     X -.-> R
+    R -.-> MO
 ```
 
 Solid arrows describe the research trajectory; dashed arrows indicate retrospective connections between questions, not derivations of one model from another.
@@ -51,6 +53,12 @@ The B37–B40 studies raised questions about stable relative clocks and the effe
 With matched ratio parameters, the three scoped models share arithmetic conditions based on rational rank and Diophantine approximation. For a fixed-window circular-diffusion model with two signed readers and known zero mean, the ordinary zero-delay hardest marginal shell fraction is approximately **0.7341** and the normalized logarithmic record-cost exponent is approximately **2.4104**. Exponentially near-rational angles produce a band-dependent cost envelope with an entry threshold, integer recurrence and a recovery scale. The recurrence concerns the bandwidth, not a physical clock period. The mathematical assumptions and caveats are in the [paper](https://doi.org/10.5281/zenodo.25777074) and [publication map](docs/publication_map.md#big-b45-readout-clocks-calibration-and-circular-diffusion).
 
 B45 is not a regrading of earlier tests, a numerical reanalysis that proves their original hypotheses, or a universal physical law. Its proofs concern new specified models; B42 remains SCIENCE NONE.
+
+### BIG-MO 01: mathematical structures as objects of observation
+
+[**Mathematical Structures as Objects of Observation: Exact readout costs in finite derivation networks**](https://doi.org/10.5281/zenodo.25787138) (30 December 2026, unrefereed preprint v1.0) opens a separate mathematical-observability thread. A verified derivation and knowledge of the network supporting it are different results. For labelled graphs on $n=2m$ vertices with odd $m\ge3$, distinguishing one even cycle from two odd cycles under a half-deletion cap takes exactly $\binom{2m}{m}/2$ existence-only queries in the worst case. Parity readout permits $O(n\log n)$ queries for adjacency recovery, excluding signal-generation cost. At $n=30$, the exact existence-only cost is 77,558,760 queries; pairwise parity tests recover the adjacency matrix using 435. Shared modules lead to cycle-space compatibility and distinct message and acquisition costs.
+
+The study extends the *question* of B44 and B45 to finite derivation networks; it neither proves a universal mathematical unification nor benchmarks Lean or AI systems. See the [publication map](docs/publication_map.md#big-mo-01-mathematical-structures-as-objects-of-observation). English canonical, Japanese reference and reproduction ZIP.
 
 ## The research architecture: preserving failures
 

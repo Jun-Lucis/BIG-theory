@@ -11,6 +11,7 @@
 - **Finite probes:** [What fixed widths can miss in nonlinear diffusion](#what-fixed-probes-miss-at-a-triple-zero) and [how precisely finite readings can locate a centroid](#sharp-centroid-readout-from-finite-probes) are companion studies in distinct models.
 - **Lineage and identification:** [BIG-B44](#big-b44-what-carries-an-individual-forward), an entry point for this research thread rather than a replacement for the programme overview.
 - **Clocks and resonance:** [BIG-B45](#big-b45-readout-clocks-calibration-and-circular-diffusion), a scoped arithmetic comparison and circular-diffusion readout theorem.
+- **Mathematical observability:** [BIG-MO 01](#big-mo-01-mathematical-structures-as-objects-of-observation) separates validation, signal generation, acquisition and interpretation in finite derivation networks.
 - **Exact finite-model results:** [all-depth hidden-deadline threshold](#consecutive-placements-are-extremal), [two-release divisibility and three-release capacity/parity](#from-fixed-words-to-freely-designed-codes).
 - **Technical follow-ons:** [observation and intervention](#5-observation-and-intervention), and [repeated readout on finite groups](#repeated-readout-on-finite-groups).
 - **Bridge and comparison:** [timed readout and the B38/B39 replay](#when-can-two-traces-still-be-read-together), as well as the separately scoped [communication and cell-record comparisons](#4-communication-and-cell-record-comparisons).
@@ -50,7 +51,9 @@ flowchart TB
       RD --> BC
     end
 
+    MO["BIG-MO 01: observing derivation networks"]
     B44 -.-> B45
+    B45 -.-> MO
     B45 -.-> AP
     B44 -.-> D18
     B44 -.-> HD
@@ -63,6 +66,7 @@ flowchart TB
 
 - **Continuity and identification:** [BIG-B44](#big-b44-what-carries-an-individual-forward) distinguishes what continues, what can be identified, and what can be identified in time.
 - **Clocks, calibration and resonance:** [BIG-B45](#big-b45-readout-clocks-calibration-and-circular-diffusion) relates selected arithmetic conditions across distinct models and develops a sharp finite-band inverse problem for circular diffusion.
+- **Mathematical observability:** [BIG-MO 01](#big-mo-01-mathematical-structures-as-objects-of-observation) extends the readout question to finite derivation networks, without claiming model equivalence.
 - **Continuous models:** [D18](#big-foi-d18-surviving-zero-curves) → [Triple Zero](#the-shape-of-readout-at-a-triple-zero) → [Two Frequencies](#two-frequencies-through-an-unknown-aperture) → [Aperture Width](#aperture-width-and-the-cost-of-reading-a-triple-zero). The last two studies use a sixth-degree gradient-energy model. They move from identifiability to sample complexity, not to an extension of the earlier branch-survival theorem.
 - **Finite probes:** [What Fixed Probes Miss at a Triple Zero](#what-fixed-probes-miss-at-a-triple-zero) branches from the triple-zero thread. [Sharp Centroid Readout from Finite Probes](#sharp-centroid-readout-from-finite-probes) studies a related centroid-recovery problem in a separate statistical model; its result does not depend on the PDE theorem.
 - **Deadlines and capacity:** [Consecutive Placements](#consecutive-placements-are-extremal) and [Reserved Leaves](#hidden-deadlines-technical-series) concern feasible rules under hidden deadlines. The [divisibility and three-release results](#from-fixed-words-to-freely-designed-codes) ask a related capacity question under separately specified coding assumptions.
@@ -82,6 +86,14 @@ For the follow-on study of observation and action, read [*What Remains Indisting
 **Jun Lucis**, *BIG-B45: Readout Clocks, Calibration and Circular Diffusion* (30 December 2026). Unrefereed preprint v1.0; [Zenodo record](https://zenodo.org/records/25777074) · [Version DOI: 10.5281/zenodo.25777074](https://doi.org/10.5281/zenodo.25777074). English canonical paper, Japanese reference explanation, and reproducibility ZIP; text, figures and data CC BY 4.0, code MIT.
 
 Matched ratio parameters connect arithmetic conditions for independent-trial time budgets, approximate clock calibration, and isolated Fourier-shell conditioning. In the separate fixed-window circular-diffusion model (two signed readers, known zero mean, independent Gaussian records), the zero-delay ordinary hardest marginal shell fraction is approximately 0.7341 and the normalized logarithmic record-cost exponent is approximately 2.4104. Exponentially near-rational angles produce a band-dependent envelope, with an entry threshold, integer recurrence, and a recovery scale governed by the logarithm of the next convergent denominator. The results concern the specified models and asymptotic regime; they do not establish physical validation, a universal governing equation, or a revision of B42 `SCIENCE NONE`.
+
+## BIG-MO 01: Mathematical Structures as Objects of Observation
+
+**Jun Lucis**, *Mathematical Structures as Objects of Observation: Exact readout costs in finite derivation networks* (30 December 2026). Unrefereed preprint v1.0; [Zenodo record](https://zenodo.org/records/25787138) · [Version DOI: 10.5281/zenodo.25787138](https://doi.org/10.5281/zenodo.25787138). English canonical manuscript, Japanese reference translation and reproduction ZIP. Text, figures and TeX sources CC BY 4.0; Python code MIT.
+
+- For $n=2m$, odd $m\ge3$, under a half-deletion cap, the exact worst-case existence-only query count for one even cycle versus two odd cycles is $\binom{2m}{m}/2$. Parity readout allows $O(n\log n)$ adjacency recovery, separately from parity generation cost. The $n=30$ example contrasts 77,558,760 existence-only queries with 435 pairwise parity queries for full adjacency recovery.
+- Shared premises impose closed-cycle compatibility; exact root costs are weighted cycle-space sums. Cut-message dimension and the costs of acquiring the messages are distinct.
+- Scope: stipulated finite rule networks, not a result about Lean's implementation or a proof of mathematical unification. The link with B44 and B45 is a shared question about observability and its cost, not a derivation of a common physical law.
 
 ## Lineage research sequence
 
