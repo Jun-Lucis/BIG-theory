@@ -106,6 +106,10 @@ Matched ratio parameters connect arithmetic conditions for independent-trial tim
 - The fixed-stage Hellinger boundaries are $49/32$ and $1/k$ in the paper's scaling; the terminal logarithmic crossover is $1/(2\sqrt{\pi})$. The first boundary can depend on the testing criterion. The proofs, assumptions and exact scaling are in the paper.
 - This extends the readout question from MO 01 to a different observation model. It does not establish general graph recovery or actual Lean proof costs.
 
+## Research note: Mathematics as an Object of Observation
+
+[English principal text and Japanese reference translation, v0.2](BIG_MO_Observability_Note.md) · [Lean 4.19.0 source](../lean/BIG_MO_Lean_Example.lean). Unrefereed research note; no separate DOI has been assigned here. The Lean example checks finite counts, not probability, general MO theorems, or a theory of human understanding.
+
 ## Lineage research sequence
 
 These are separate models and comparisons, not successive versions of one model. For the synthesis, start with [BIG-B44](#big-b44-what-carries-an-individual-forward).
