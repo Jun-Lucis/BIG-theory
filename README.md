@@ -52,6 +52,12 @@ With matched ratio parameters, the three scoped models share arithmetic conditio
 
 B45 is not a regrading of earlier tests, a numerical reanalysis that proves their original hypotheses, or a universal physical law. Its proofs concern new specified models; B42 remains SCIENCE NONE.
 
+### BIG-MO 01: mathematical structures as objects of observation
+
+[**Mathematical Structures as Objects of Observation: Exact readout costs in finite derivation networks**](https://doi.org/10.5281/zenodo.25787138) (30 December 2026, unrefereed preprint v1.0) opens a separate mathematical-observability thread. A verified derivation and knowledge of the network supporting it are different results. In a finite graph model, existence-only readout takes exactly half the central binomial coefficient in worst-case queries, while parity readout permits adjacency recovery with \(O(n\log n)\) queries, excluding signal-generation cost. Shared modules lead to cycle-space compatibility and distinct message and acquisition costs.
+
+The study extends the *question* of B44 and B45 to finite derivation networks; it neither proves a universal mathematical unification nor benchmarks Lean or AI systems. See the [publication map](docs/publication_map.md#big-mo-01-mathematical-structures-as-objects-of-observation). English canonical, Japanese reference and reproduction ZIP.
+
 ## The research architecture: preserving failures
 
 The separate [**Failure-Preserving AI-Assisted Research** repository](https://github.com/Jun-Lucis/failure-preserving-research) documents the methodological side of BIG ([methodology preprint v1.0, 6 October 2026](https://doi.org/10.5281/zenodo.23171698)):
