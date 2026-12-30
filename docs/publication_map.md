@@ -12,6 +12,7 @@
 - **Lineage and identification:** [BIG-B44](#big-b44-what-carries-an-individual-forward), an entry point for this research thread rather than a replacement for the programme overview.
 - **Clocks and resonance:** [BIG-B45](#big-b45-readout-clocks-calibration-and-circular-diffusion), a scoped arithmetic comparison and circular-diffusion readout theorem.
 - **Mathematical observability:** [BIG-MO 01](#big-mo-01-mathematical-structures-as-objects-of-observation) separates validation, signal generation, acquisition and interpretation in finite derivation networks.
+- **Noisy one-bit readout:** [BIG-MO 02](#big-mo-02-when-the-best-bit-changes) studies a different, unlabelled sampling model.
 - **Exact finite-model results:** [all-depth hidden-deadline threshold](#consecutive-placements-are-extremal), [two-release divisibility and three-release capacity/parity](#from-fixed-words-to-freely-designed-codes).
 - **Technical follow-ons:** [observation and intervention](#5-observation-and-intervention), and [repeated readout on finite groups](#repeated-readout-on-finite-groups).
 - **Bridge and comparison:** [timed readout and the B38/B39 replay](#when-can-two-traces-still-be-read-together), as well as the separately scoped [communication and cell-record comparisons](#4-communication-and-cell-record-comparisons).
@@ -54,6 +55,8 @@ flowchart TB
     MO["BIG-MO 01: observing derivation networks"]
     B44 -.-> B45
     B45 -.-> MO
+    MO2["BIG-MO 02: noisy one-bit cycle readout"]
+    MO -.-> MO2
     B45 -.-> AP
     B44 -.-> D18
     B44 -.-> HD
@@ -94,6 +97,14 @@ Matched ratio parameters connect arithmetic conditions for independent-trial tim
 - For $n=2m$, odd $m\ge3$, under a half-deletion cap, the exact worst-case existence-only query count for one even cycle versus two odd cycles is $\binom{2m}{m}/2$. Parity readout allows $O(n\log n)$ adjacency recovery, separately from parity generation cost. The $n=30$ example contrasts 77,558,760 existence-only queries with 435 pairwise parity queries for full adjacency recovery.
 - Shared premises impose closed-cycle compatibility; exact root costs are weighted cycle-space sums. Cut-message dimension and the costs of acquiring the messages are distinct.
 - Scope: stipulated finite rule networks, not a result about Lean's implementation or a proof of mathematical unification. The link with B44 and B45 is a shared question about observability and its cost, not a derivation of a common physical law.
+
+## BIG-MO 02: When the Best Bit Changes
+
+**Jun Lucis**, *When the Best Bit Changes: A Noise-Driven Staircase in Reading Cycle Structure* (31 December 2026). Unrefereed preprint v1.0; [version DOI](https://doi.org/10.5281/zenodo.25799593) · [Zenodo record](https://zenodo.org/records/25799593). English canonical text, Japanese reference translation and reproduction ZIP. Text, figures and data CC BY 4.0; code MIT.
+
+- Uniformly sample vertices of a 2-regular graph and retain only a bit of the unlabelled induced-edge count. The first differing cycle length controls the first differing moment. For the one-cycle versus two-cycle family, symmetric bit-flip noise changes the best fixed readout for repeated testing.
+- The fixed-stage Hellinger boundaries are $49/32$ and $1/k$ in the paper's scaling; the terminal logarithmic crossover is $1/(2\sqrt{\pi})$. The first boundary can depend on the testing criterion. The proofs, assumptions and exact scaling are in the paper.
+- This extends the readout question from MO 01 to a different observation model. It does not establish general graph recovery or actual Lean proof costs.
 
 ## Lineage research sequence
 
