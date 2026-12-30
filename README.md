@@ -68,6 +68,10 @@ The study extends the *question* of B44 and B45 to finite derivation networks; i
 
 MO 01 studies active labelled queries; MO 02 studies random unlabelled samples and noisy one-bit readout. They share an observability question, not an identical observation model.
 
+### Research note: mathematics as an object of observation
+
+[**Mathematics as an Object of Observation: Beyond Proof Verification**](docs/BIG_MO_Observability_Note.md) (v0.2, unrefereed research note) uses a six-vertex example to distinguish AI-assisted exploration, formal proof checking and human interpretation. Its [Lean 4.19.0 source](lean/BIG_MO_Lean_Example.lean) checks the finite counts, not the general statistical claims of MO 02. The note is a methodological bridge, not a new theorem about AI or Lean.
+
 ## The research architecture: preserving failures
 
 The separate [**Failure-Preserving AI-Assisted Research** repository](https://github.com/Jun-Lucis/failure-preserving-research) documents the methodological side of BIG ([methodology preprint v1.0, 6 October 2026](https://doi.org/10.5281/zenodo.23171698)):
