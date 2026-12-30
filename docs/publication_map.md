@@ -3,6 +3,8 @@
 
 ## Reading paths
 
+- **2026 retrospective and research methodology:** [English overview](../README.md#2026-in-retrospect-from-boundary-intuition-to-readout-mathematics) · [日本語概要](BIG_overview_ja.md#2026年の研究成果問いが数理になって戻ってきた) · [Failure-Preserving AI-Assisted Research](https://github.com/Jun-Lucis/failure-preserving-research).
+
 - **日本語で読む / Japanese introduction:** [BIG日本語概要](BIG_overview_ja.md) · [動画から来た方へ：B16・B17の関連資料](start_here_ja.md).
 - **Programme overview:** [BIG-wide synthesis](https://zenodo.org/records/23486616), including preserved negative findings.
 - **Continuous interfaces and readout:** [D18 and follow-ons](#1-interfaces-and-survival), including [triple-zero kernel shape](#the-shape-of-readout-at-a-triple-zero) and two follow-ons: [two-frequency identifiability](#two-frequencies-through-an-unknown-aperture) and [sample complexity through an aperture](#aperture-width-and-the-cost-of-reading-a-triple-zero).

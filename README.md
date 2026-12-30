@@ -10,15 +10,66 @@ Boundary Information Geometry (BIG) is an exploratory research programme by Jun 
 
 ![BIG research map: lineage, interfaces and PDEs, deadlines, and repetition and intervention. The reading links follow below.](docs/figures/big-research-map-en.png)
 
+## 2026 in retrospect: from boundary intuition to readout mathematics
+
+The philosophical starting point of BIG is individuality through changing relationships: interaction without assimilation. The mathematical programme asks related but testable questions about boundary shape, retained history, observability and time.
+
+Two late-2026 papers mark the development of this question. [BIG-B44](https://doi.org/10.5281/zenodo.25435411) distinguishes actual continuity, identification, and availability before a decision. [**BIG-B45**](https://doi.org/10.5281/zenodo.25777074) asks how time budgets, calibration and the cost of observation constrain reliable readout.
+
+```mermaid
+flowchart TD
+    Q["Boundary and individuality"]
+    A["B-series: fields, interfaces, traces and response"]
+    T["B37–B40: relative timing and calibration"]
+    X["B42: SCIENCE NONE (retained)"]
+    F["FOI: interfaces, deadlines, repetition, measurement"]
+    L["B44: lineage, identification and availability"]
+    R["B45: clocks, calibration and circular diffusion"]
+    Q --> A --> T --> X --> F --> L --> R
+    T -.-> R
+    X -.-> R
+```
+
+Solid arrows describe the research trajectory; dashed arrows indicate retrospective connections between questions, not derivations of one model from another.
+
+| Stage | What the research retained |
+| --- | --- |
+| Fields and traces | [B16](https://doi.org/10.5281/zenodo.23402231) and [B17](https://doi.org/10.5281/zenodo.23405881) distinguish retained traces, their position and their effects on a later stimulus within specified models. |
+| Timing and calibration | [B37–B38](docs/research_status_update_B37_B38.md) redirected failed absolute peak-timing tests toward relative lag. [B39](docs/research_status_update_B39.md) and [B40](docs/research_status_update_B40.md) explored clock changes and the limits of readout reconstruction. |
+| Physical eligibility | [B42](https://doi.org/10.5281/zenodo.23432804) retained **SCIENCE NONE**: no independently calibrated, distinct BIG-specific physical prediction was established. |
+| Reframed mathematical questions | [D18](https://doi.org/10.5281/zenodo.25110274), [hidden deadlines](https://doi.org/10.5281/zenodo.25433535), and [repeated readout](https://doi.org/10.5281/zenodo.25557051) investigated survival, timing and identification in distinct continuous and finite models. |
+| Late-2026 results | B44 organizes lineage questions; [aperture width and sampling](https://doi.org/10.5281/zenodo.25672853), [finite-probe centroid recovery](https://doi.org/10.5281/zenodo.25748072), and B45 develop explicit limits on readout resources. |
+
+### BIG-B45: recovering questions, not reversing verdicts
+
+The B37–B40 studies raised questions about stable relative clocks and the effect of calibration on readout. B42 identified physical eligibility and observation limits. A later [timed-readout replay](https://doi.org/10.5281/zenodo.25546224) revisited archived B38/B39 responses under hypothetical arrival conditions. B45 takes these questions into new, separately defined mathematical models:
+
+- independent trials under a hard time budget;
+- the maximal distortion of a clock compatible with approximate increment calibration;
+- isolated Fourier-shell conditioning and simultaneous finite-band inversion in circular diffusion.
+
+With matched ratio parameters, the three scoped models share arithmetic conditions based on rational rank and Diophantine approximation. For a fixed-window circular-diffusion model with two signed readers and known zero mean, the ordinary zero-delay hardest marginal shell fraction is approximately **0.7341** and the normalized logarithmic record-cost exponent is approximately **2.4104**. Exponentially near-rational angles produce a band-dependent cost envelope with an entry threshold, integer recurrence and a recovery scale. The recurrence concerns the bandwidth, not a physical clock period. The mathematical assumptions and caveats are in the [paper](https://doi.org/10.5281/zenodo.25777074) and [publication map](docs/publication_map.md#big-b45-readout-clocks-calibration-and-circular-diffusion).
+
+B45 is not a regrading of earlier tests, a numerical reanalysis that proves their original hypotheses, or a universal physical law. Its proofs concern new specified models; B42 remains SCIENCE NONE.
+
+## The research architecture: preserving failures
+
+The separate [**Failure-Preserving AI-Assisted Research** repository](https://github.com/Jun-Lucis/failure-preserving-research) documents the methodological side of BIG ([methodology preprint v1.0, 6 October 2026](https://doi.org/10.5281/zenodo.23171698)):
+
+- **Micro:** formulate with AI, execute independently in Python/Colab, inspect discrepancies and reconsider.
+- **Meso:** freeze a test prospectively, retain its verdict, and evaluate redesigned hypotheses in fresh tests.
+- **Macro:** retrieve earlier failures, measurements and diagnostics to formulate new questions.
+- **Experimental handoff:** distinguish computation and model comparison from the physical measurements that require experimental validation.
+
+The frozen B19–B40 audit identifies explicit downstream backward links for 22 of 25 negative or limiting source stages ([v0.3 audit](https://github.com/Jun-Lucis/failure-preserving-research/blob/main/docs/quantitative_lineage_audit_v0_3.md)). This is a descriptive statistic from one researcher's documented interval, not a general AI-productivity result. B45 is a subsequent illustration of the methodological idea. In a philosophical sense, the research process itself preserves something through change: questions and records survive the replacement of hypotheses. This is an analogy, not a shared mathematical theorem. It has not been added to the original frozen audit statistics. The methodology and BIG's scientific claims must be assessed separately.
+
 ## Four ways into the research
 
 1. **Lineage and individuality.** What actually continues through change, what can an observer identify, and what can be identified in time to act? Start with [BIG-B44: What Carries an Individual Forward?](https://zenodo.org/records/25435411).
 2. **Interfaces and continuous models.** [The Shape of Readout at a Triple Zero](https://zenodo.org/records/25616713) links readout shape to which zero curve survives in a calibrated comparison. [Two Frequencies Through an Unknown Aperture](docs/publication_map.md#two-frequencies-through-an-unknown-aperture) asks when flux and reaction can be distinguished despite a common unknown aperture in a separate sixth-degree-gradient model. [Aperture Width and the Cost of Reading a Triple Zero](docs/publication_map.md#aperture-width-and-the-cost-of-reading-a-triple-zero) asks how many samples are needed: narrowing the aperture helps up to the diffusion length, but not beyond it at the level of the short-time exponent.
-   Two companion preprints ask what a finite set of probes can tell us: [What Fixed Probes Miss at a Triple Zero](docs/publication_map.md#what-fixed-probes-miss-at-a-triple-zero) constructs identical readings at prescribed widths with opposite local outcomes at another width; [Sharp Centroid Readout from Finite Probes](docs/publication_map.md#sharp-centroid-readout-from-finite-probes) gives sharp limits for estimating a narrow distribution’s centroid from noisy finite readings.
-3. **Deadlines and identification.** [Consecutive Placements Are Extremal](https://zenodo.org/records/25433535) gives an exact hidden-deadline threshold in a binary model. [The two-release divisibility law](https://zenodo.org/records/25509049) asks when timing collisions can increase capacity.
+   Two companion preprints ask what a finite set of probes can tell us: [What Fixed Probes Miss at a Triple Zero](docs/publication_map.md#what-fixed-probes-miss-at-a-triple-zero) constructs identical readings at prescribed widths with opposite local outcomes at another width; [Sharp Centroid Readout from Finite Probes](docs/publication_map.md#sharp-centroid-readout-from-finite-probes) gives sharp limits for estimating a narrow distribution’s centroid from noisy finite readings, including an additive leading intrinsic-plus-noise coefficient at the crossover scale.
+3. **Deadlines and identification.** [Consecutive Placements Are Extremal](https://zenodo.org/records/25433535) gives an exact hidden-deadline threshold in a binary model. [The two-release divisibility law](https://zenodo.org/records/25509049) asks when timing collisions can increase capacity; the [three-release capacity and parity law](https://doi.org/10.5281/zenodo.25513063) gives a normalized limit of 14/27 in its specified binary model.
 4. **Repetition and intervention.** [When a Hidden Difference Returns](https://zenodo.org/records/25557051) studies when a hidden difference becomes visible under repeated readout. [What Remains Indistinguishable Under Intervention?](https://zenodo.org/records/25521048) asks what can change while selected observations stay the same.
-
-**BIG-B45 — Readout Clocks, Calibration and Circular Diffusion.** [New preprint (30 December 2026)](https://doi.org/10.5281/zenodo.25777074) connects arithmetic conditions for clock calibration, independent-trial time budgets and isolated Fourier-shell conditioning. In a separate circular-diffusion model it characterizes the record cost of near-resonance, including its band-dependent peaks and recovery. [Scope and results](docs/publication_map.md#big-b45-readout-clocks-calibration-and-circular-diffusion).
 
 **Evidence and reproducibility.** Theorems are scoped to their models; numerical results are not physical validation. No independently calibrated BIG-specific physical law has been established. The [limitations](docs/limitations.md), [full publication map](docs/publication_map.md), and research record below preserve negative and inconclusive outcomes alongside positive results. Cite the version-specific DOI from the map.
 
