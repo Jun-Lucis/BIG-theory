@@ -108,7 +108,7 @@ Matched ratio parameters connect arithmetic conditions for independent-trial tim
 
 ## Research note: Mathematics as an Object of Observation
 
-[English principal text and Japanese reference translation, v0.2](BIG_MO_Observability_Note.md) · [Lean 4.19.0 source](../lean/BIG_MO_Lean_Example.lean). Unrefereed research note; no separate DOI has been assigned here. The Lean example checks finite counts, not probability, general MO theorems, or a theory of human understanding.
+[English principal text and Japanese reference translation, v1.0](BIG_MO_Observability_Note.md) · [Lean 4.19.0 source](../lean/BIG_MO_Lean_Example.lean) · [Version DOI: 10.5281/zenodo.25816764](https://doi.org/10.5281/zenodo.25816764). Unrefereed preprint; text CC BY 4.0, code MIT. The Lean example checks finite counts, not probability, general MO theorems, or a theory of human understanding.
 
 ## Lineage research sequence
 
