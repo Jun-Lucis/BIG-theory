@@ -70,7 +70,7 @@ MO 01 studies active labelled queries; MO 02 studies random unlabelled samples a
 
 ### Research note: mathematics as an object of observation
 
-[**Mathematics as an Object of Observation: Beyond Proof Verification**](docs/BIG_MO_Observability_Note.md) (v0.2, unrefereed research note) uses a six-vertex example to distinguish AI-assisted exploration, formal proof checking and human interpretation. Its [Lean 4.19.0 source](lean/BIG_MO_Lean_Example.lean) checks the finite counts, not the general statistical claims of MO 02. The note is a methodological bridge, not a new theorem about AI or Lean.
+[**Mathematics as an Object of Observation: Beyond Proof Verification**](docs/BIG_MO_Observability_Note.md) ([v1.0, unrefereed preprint](https://doi.org/10.5281/zenodo.25816764)) uses a six-vertex example to distinguish AI-assisted exploration, formal proof checking and human interpretation. Its [Lean 4.19.0 source](lean/BIG_MO_Lean_Example.lean) checks the finite counts, not the general statistical claims of MO 02. The note is a methodological bridge, not a new theorem about AI or Lean.
 
 ## The research architecture: preserving failures
 

@@ -1,6 +1,8 @@
 # Mathematics as an Object of Observation: Beyond Proof Verification
 
-*Jun Lucis  •  Boundary Information Geometry  •  Research note v0.2 · unrefereed*
+*Jun Lucis  •  Boundary Information Geometry  •  Research note v1.0 · unrefereed · 31 December 2026*
+
+[Zenodo v1.0](https://doi.org/10.5281/zenodo.25816764) · Text: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · Code: [MIT](../lean/BIG_MO_Lean_Example.LICENSE)
 
 English principal text
 
