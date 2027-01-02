@@ -106,6 +106,14 @@ Matched ratio parameters connect arithmetic conditions for independent-trial tim
 - The fixed-stage Hellinger boundaries are $49/32$ and $1/k$ in the paper's scaling; the terminal logarithmic crossover is $1/(2\sqrt{\pi})$. The first boundary can depend on the testing criterion. The proofs, assumptions and exact scaling are in the paper.
 - This extends the readout question from MO 01 to a different observation model. It does not establish general graph recovery or actual Lean proof costs.
 
+## BIG-MO 03: Reading Connectivity Without Reconstructing the Graph
+
+**Jun Lucis**, v1.2, 2 January 2027, unrefereed technical report. [Zenodo version DOI](https://doi.org/10.5281/zenodo.25895471). English canonical text, Japanese reference translation, Lean sources, witness and enumeration checks, and build evidence. Text and figures CC BY 4.0; original code and Lean MIT.
+
+- Fixed, exact single-edge queries on labelled 2-regular graphs: connectedness versus full edge reconstruction. At n=7, the respective minima are 12 and 13; for n≥7 the gap is floor((n−1)/2) − floor(n/3).
+- The main classification and minima have Lean companion proofs. The equality-case corollary on all optimal connectedness designs is proved in the report, not separately formalized in Lean. The result is not an adaptive or noisy-query theorem, nor a general theorem about Lean proof dependencies.
+- [Bilingual research path](BIG_MO_Research_Path.md): why the series studies what an observation preserves, what it loses and what recovery costs. No claim of universal unification or research priority.
+
 ## Research note: Mathematics as an Object of Observation
 
 [English principal text and Japanese reference translation, v1.0](BIG_MO_Observability_Note.md) · [Lean 4.19.0 source](../lean/BIG_MO_Lean_Example.lean) · [Version DOI: 10.5281/zenodo.25816764](https://doi.org/10.5281/zenodo.25816764). Unrefereed preprint; text CC BY 4.0, code MIT. The Lean example checks finite counts, not probability, general MO theorems, or a theory of human understanding.
