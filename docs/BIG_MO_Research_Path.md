@@ -24,6 +24,10 @@ The sequence is a change of models, not a derivation of one paper from the next.
 
 [Mathematics as an Object of Observation: Beyond Proof Verification](https://doi.org/10.5281/zenodo.25816764) explains the roles of AI-assisted exploration, formal checking and human interpretation. AI can suggest routes; Lean checks a formal statement against its definitions and assumptions; people still need to judge whether that statement answers the intended question. The report and its verification materials should be read together.
 
+### Why the first design matters
+
+At seven vertices, two optimal 12-question designs for A can leave different costs for upgrading to B. Consider the nine unqueried edges as three triangles. If all three triangles share one hub, two further fixed edge questions are necessary and sufficient: a single added question can destroy at most one triangle, leaving two cycles sharing the hub. If the triangles form a chain with distinct joining vertices, one further question on any edge of the middle triangle suffices: the two remaining cycles are vertex-disjoint. Thus the totals are 14 and 13 respectively, even though both initial designs cost 12. This is an illustration of the paper's safety criteria, not a claim that 14 is the global minimum for B.
+
 <a id="japanese"></a>
 ## 日本語
 
@@ -46,3 +50,7 @@ The sequence is a change of models, not a derivation of one paper from the next.
 [B44](https://doi.org/10.5281/zenodo.25435411) は実際に続くもの、識別できるもの、決定に間に合うものを分けます。[B45](https://doi.org/10.5281/zenodo.25777074) は指定された模型で読取りの時計・較正・コストを調べます。BIG-MO はその問いを有限の数学的構造に向けます。共通の問題意識であって、共通の運動方程式や物理的実証ではありません。
 
 [研究構想短報](https://doi.org/10.5281/zenodo.25816764)では、AIによる探索、Leanによる形式検証、人間による意味づけを区別します。AIは経路の候補を出し、Leanは定義と仮定のもとで形式的な命題を検査します。その命題が意図した問いに答えているか、何が読み取れないかを判断する作業は残ります。
+
+### 同じ質問数でも、次の読取りは違う
+
+7頂点では、A の最適設計はいずれも12質問ですが、B へ拡張するコストは設計によって異なります。未質問の9辺を三角形三つとして残す場合を考えます。三つが一つの頂点を共有する風車型では、B にするには追加2質問が必要十分です。1辺を質問しても、残る二つの閉路が頂点を共有するからです。一方、三角形が異なる接合点で鎖状につながる場合は、中央の三角形のどの1辺を質問しても、残る二つの閉路が頂点素になるため、追加1質問で足ります。合計はそれぞれ14と13です。これは本文の安全性条件から得られる例であり、B 全体の最小値が14という意味ではありません。
