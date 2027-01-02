@@ -1,6 +1,6 @@
 # Boundary Information Geometry (BIG)
 
-[日本語ではじめる](docs/BIG_overview_ja.md) · [動画から来た方へ](docs/start_here_ja.md) · [Full publication map](docs/publication_map.md) · [Programme overview](https://zenodo.org/records/23486616)
+[日本語ではじめる](docs/BIG_overview_ja.md) · [動画から来た方へ](docs/start_here_ja.md) · [Full publication map](docs/publication_map.md) · [BIG-MO research path](docs/BIG_MO_Research_Path.md) · [Programme overview](https://zenodo.org/records/23486616)
 
 **動画から来た方へ：** [B16・B17を日本語で読む](docs/start_here_ja.md#動画から来た方へ)（図の元になった論文・再現資料への案内）
 
@@ -66,7 +66,13 @@ The study extends the *question* of B44 and B45 to finite derivation networks; i
 
 [**When the Best Bit Changes: A Noise-Driven Staircase in Reading Cycle Structure**](https://doi.org/10.5281/zenodo.25799593) (31 December 2026, unrefereed preprint v1.0) asks which single bit of an unlabelled induced-edge count best distinguishes one even cycle from two odd cycles under repeated noisy readout. The preferred bit changes with symmetric noise; the paper derives fixed-stage transitions and a logarithmic-scale terminal crossover at $1/(2\sqrt{\pi})$. This is a finite statistical model, not a claim about Lean's proof costs. English canonical text, Japanese reference translation, figures and verification code are included. Text, figures and data: CC BY 4.0; code: MIT.
 
-MO 01 studies active labelled queries; MO 02 studies random unlabelled samples and noisy one-bit readout. They share an observability question, not an identical observation model.
+MO 01 studies active labelled queries in finite derivation networks; MO 02 studies random unlabelled samples and noisy one-bit readout; MO 03 studies fixed exact edge queries for a chosen graph property versus full reconstruction. They share an observability question, not an identical observation model.
+
+### BIG-MO 03: reading a property without reconstructing the object
+
+[**Reading Connectivity Without Reconstructing the Graph**](https://doi.org/10.5281/zenodo.25895471) (v1.2, technical report, 2 January 2027) compares fixed exact edge queries for connectedness and full reconstruction of labelled 2-regular graphs. At seven vertices the minimum is 12 versus 13 questions. The main results have Lean companion proofs; the optimal-design corollary is proved in the text, not separately formalized. This is a graph model, not a general theorem on proof dependencies.
+
+[**Why study mathematics as an object of observation?**](docs/BIG_MO_Research_Path.md) · [日本語で読む](docs/BIG_MO_Research_Path.md#japanese)
 
 ### Research note: mathematics as an object of observation
 
